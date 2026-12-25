@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<title>Vạn Cổ Thần Đế 3D</title>
+<meta name="claude:search" content="Bản đồ vũ trụ 3D của truyện Vạn Cổ Thần Đế. Bấm vào 25 thế giới như Côn Lôn giới, Thiên Đình giới, Vô Định Thần Hải, Bách Tộc Vương Thành để bay tới xem thông tin kèm số chương, rồi bước qua cổng vào cảnh 3D có núi, sông, thành. Có sơ đồ 2D cùng bố cục.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Philosopher:wght@700&display=swap">
+<style>
+:root{--nen:#140d0b;--mat:rgba(30,19,15,.9);--vien:rgba(240,190,120,.2);--chu:#f7eadb;--phu:#cdb39a;--vang:#f3c06a;--dam:#1b0f08;--cam:#e8823c}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;overflow:hidden;background:var(--nen);color:var(--chu);font:400 15px/1.55 'Be Vietnam Pro',system-ui,sans-serif;-webkit-tap-highlight-color:transparent;overscroll-behavior:none;touch-action:pan-y}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:2px solid var(--vang);outline-offset:2px}
+[hidden]{display:none!important}
+#gl,#sd{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;outline:none}
+#sd{background:var(--nen)}
+h1,h2,.ten{font-family:'Philosopher','Be Vietnam Pro',sans-serif;font-weight:700;line-height:1.12;text-wrap:balance}
+#tren{position:fixed;left:20px;right:20px;top:16px;display:flex;align-items:flex-start;gap:12px;pointer-events:none;z-index:5}
+#tren::before{content:"";position:fixed;left:0;right:0;top:0;height:120px;background:linear-gradient(rgba(16,9,6,.66),transparent);z-index:-1;pointer-events:none}
+#tren>*{pointer-events:auto}
+#tua{flex:1;min-width:0;pointer-events:none;text-shadow:0 2px 14px #000}
+#tua h1{font-size:30px;color:var(--vang)}
+#tua p{color:var(--phu);font-size:14px;margin-top:2px}
+.nut{min-height:44px;padding:0 16px;border-radius:10px;background:var(--mat);border:1px solid var(--vien);display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap;font-weight:500}
+.nut:hover{border-color:var(--vang)}
+.chinh{background:var(--vang);color:var(--dam);border-color:transparent;font-weight:600}
+.chinh:hover{background:#ffd48a}
+.doi{align-items:center;display:flex;background:var(--mat);border:1px solid var(--vien);border-radius:10px;padding:0 3px}
+.doi button{min-height:44px;min-width:52px;padding:0 12px;border-radius:7px;font-weight:500;color:var(--phu)}
+.doi button[aria-pressed=true]{background:var(--vang);color:var(--dam);font-weight:600}
+#nhan{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:2}
+.nh{position:absolute;left:0;top:0;padding:5px 9px;border-radius:7px;font-size:14px;font-weight:500;white-space:nowrap;background:rgba(20,12,9,.66);will-change:transform;opacity:0;transition:opacity .2s}
+.nh::before{content:"";position:absolute;inset:-9px -3px}
+.nh i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--m,var(--vang));margin-right:7px;vertical-align:1px}
+.nh:hover,.nh.chon{background:var(--vang);color:var(--dam)}
+.bang{position:fixed;z-index:6;background:var(--mat);border:1px solid var(--vien);border-radius:14px;backdrop-filter:blur(10px)}
+#tin{right:20px;top:78px;width:348px;max-height:calc(100dvh - 160px);display:flex;flex-direction:column;overflow:hidden}
+#tin .dau{padding:16px 52px 10px 18px}
+#tin .ten{font-size:25px;color:var(--vang)}
+#tin .loai{color:var(--phu);font-size:14px;margin-top:3px}
+#tin .cuon{overflow:auto;padding:0 18px 14px;overscroll-behavior:contain}
+.dong{position:absolute;right:6px;top:6px;width:44px;height:44px;font-size:22px;line-height:1;color:var(--phu)}
+.dong:hover{color:var(--chu)}
+.y{padding:9px 0;border-top:1px solid rgba(240,190,120,.12)}
+.y a{display:inline-block;color:var(--vang);font-size:13px;text-decoration:none;margin-top:2px}
+.y a:hover{text-decoration:underline}
+.mh{margin-top:8px;padding:10px 12px;border-radius:9px;background:rgba(159,198,176,.1);font-size:14px;color:#c9dccf}
+.mh b{color:#a9d3bb;font-weight:600}
+#tin .chan{padding:12px 18px 16px;border-top:1px solid var(--vien)}
+#tin .chan .nut{width:100%}
+#ds{left:20px;top:88px;width:300px;max-height:calc(100dvh - 170px);overflow:auto;padding:8px 8px 12px}
+#ds h2{font-size:16px;padding:12px 10px 4px;color:var(--m)}
+#ds button{display:flex;width:100%;min-height:44px;padding:6px 10px;border-radius:8px;text-align:left;align-items:center;justify-content:space-between;gap:8px}
+#ds button:hover{background:rgba(243,192,106,.13)}
+#ds small{font-size:13px;color:var(--phu)}
+#duoi{position:fixed;left:20px;right:20px;bottom:18px;z-index:4;display:flex;justify-content:space-between;align-items:flex-end;gap:12px;pointer-events:none}
+#duoi::before{content:"";position:fixed;left:0;right:0;bottom:0;height:80px;background:linear-gradient(transparent,rgba(16,9,6,.6));z-index:-1;pointer-events:none}
+#duoi>*{pointer-events:auto}
+#meo{color:var(--phu);font-size:13.5px;text-shadow:0 1px 6px #000,0 0 2px #000;pointer-events:none;max-width:760px}
+#meo b{color:var(--chu);font-weight:600}
+#nguon{left:50%;top:50%;transform:translate(-50%,-50%);width:min(620px,calc(100vw - 24px));max-height:calc(100dvh - 40px);overflow:auto;padding:22px 24px;z-index:20;background:rgba(30,19,15,.98)}
+#nguon h2{font-size:24px;color:var(--vang);margin-bottom:8px}
+#nguon h3{font-size:15px;margin:16px 0 4px}
+#nguon li{margin:4px 0 4px 18px}
+#nguon a{color:var(--vang)}
+#can{position:fixed;left:22px;bottom:74px;width:124px;height:124px;border-radius:50%;border:1px solid var(--vien);background:rgba(20,12,9,.45);z-index:5;touch-action:none}
+#can span{position:absolute;left:37px;top:37px;width:50px;height:50px;border-radius:50%;background:rgba(243,192,106,.85)}
+#cho{position:fixed;inset:0;z-index:30;display:grid;place-content:center;justify-items:center;text-align:center;gap:14px;padding:24px;background:radial-gradient(circle at 50% 60%,#5b2c12 0,#22120b 46%,#120a08 100%);transition:opacity .7s}
+#cho.an{opacity:0;pointer-events:none}
+#cho .ten{font-size:min(56px,12vw);color:var(--vang)}
+#cho p{color:var(--phu);min-height:24px;max-width:32em}
+#vach{width:min(300px,70vw);height:4px;border-radius:2px;background:rgba(243,192,106,.18);overflow:hidden}
+#vach i{display:block;height:100%;width:100%;background:var(--vang);transform-origin:0 0;transform:scaleX(.02);transition:transform .35s}
+@media (max-width:760px){
+ #tren{left:12px;right:12px;top:10px;flex-wrap:wrap;gap:8px}
+ #tua{flex:1 0 100%}#tua h1{font-size:23px}#tua p{font-size:13px}
+ .nut{padding:0 12px}
+ #tin{left:8px;right:8px;top:auto;bottom:8px;width:auto;max-height:46dvh;background:rgba(30,19,15,.95)}
+ #tin .dau{padding:12px 50px 6px 16px}#tin .ten{font-size:21px}
+ #tin .cuon{padding:0 16px 8px}#tin .chan{padding:8px 16px 12px}
+ #ds{left:8px;right:8px;top:124px;width:auto;max-height:calc(100dvh - 140px);z-index:8;background:rgba(30,19,15,.97)}
+ #duoi{left:12px;right:12px;bottom:12px}
+ .nh{font-size:13px;padding:4px 7px}
+ body.mo #duoi,body.mo #can{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<canvas id="gl" tabindex="0" aria-label="Cảnh 3D"></canvas><canvas id="sd" hidden aria-label="Sơ đồ 2D"></canvas><div id="nhan"></div>
+<header id="tren"><div id="tua"><h1>Vạn Cổ Thần Đế</h1><p>Bản đồ vũ trụ dựng theo lời truyện</p></div>
+<button class="nut" id="bRa" hidden>← Ra vũ trụ</button><button class="nut" id="bCao" hidden aria-pressed="false">Bay lên cao</button>
+<div class="doi" id="doi" role="group" aria-label="Kiểu xem"><button id="b3" aria-pressed="true">3D</button><button id="b2" aria-pressed="false">2D</button></div>
+<button class="nut" id="bDs" aria-expanded="false">Danh sách</button><button class="nut" id="bNg">Nguồn</button></header>
+<nav id="ds" class="bang" hidden aria-label="Danh sách thế giới"></nav>
+<aside id="tin" class="bang" hidden aria-live="polite"><button class="dong" aria-label="Đóng" id="tinX">×</button><div class="dau"><div class="ten" id="tTen"></div><div class="loai" id="tLoai"></div></div><div class="cuon" id="tNd"></div><div class="chan" id="tCh"><button class="nut chinh" id="bVao">Bước qua cổng</button></div></aside>
+<footer id="duoi"><div id="meo"></div><button class="nut" id="bToan">Toàn cảnh</button></footer>
+<div id="can" hidden aria-hidden="true"><span></span></div>
+<section id="nguon" class="bang" hidden role="dialog" aria-label="Nguồn và phần ước lượng"></section>
+<div id="cho"><div class="ten">Vạn Cổ Thần Đế</div><p id="choT">Đang tải thư viện 3D…</p><div id="vach"><i></i></div></div>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script>window.addEventListener('error',function(e){var t=document.getElementById('choT');if(t&&!window.DA_CHAY)t.textContent='Chưa tải được phần 3D. Hãy kiểm tra mạng rồi tải lại trang. ('+(e.message||'lỗi tải')+')'},true)</script>
+<script type="module">
+import * as THREE from 'three';
+import { mergeGeometries, mergeVertices } from 'three/addons/utils/BufferGeometryUtils.js';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+/*MA*/
+</script></body></html>
