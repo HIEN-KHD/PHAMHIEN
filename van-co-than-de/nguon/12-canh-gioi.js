@@ -1,0 +1,36 @@
+/* ===== Cảnh giới tu luyện, thấp tới cao =====
+   nho: [tên bậc nhỏ, dòng chương]; tt: [câu, dòng chương]; tl: tinh thần lực tương ứng */
+const CG_NHOM = { vo: ['Võ Đạo và Ngư Long', '#8fbf6a'], thanh: ['Thánh cảnh', '#6fb7d8'], than: ['Thần cảnh', '#f3c06a'], to: ['Đỉnh vũ trụ', '#ff8a5a'] };
+const CG = [
+  { id: 'hoang-cuc', ten: 'Hoàng Cực cảnh', nhom: 'vo', nho: [['Sơ kỳ', 3], ['Trung kỳ', 3], ['Hậu kỳ', 3], ['Tiểu cực vị', 3], ['Trung cực vị', 3], ['Đại cực vị', 3], ['Đại viên mãn', 3]],
+    tt: [['Bậc đầu của Võ Đạo. Tẩy tủy kinh mạch xong là đạt sơ kỳ.', 3], ['Ba kỳ đầu lo khai thông kinh mạch, dùng chân khí giữ vững thân thể.', 3], ['Trên đại viên mãn còn có vô thượng cực cảnh. Trương Nhược Trần đạt tới rồi mới lên Huyền Cực cảnh.', 63]] },
+  { id: 'huyen-cuc', ten: 'Huyền Cực cảnh', nhom: 'vo', nho: [['Sơ kỳ', 63], ['Trung kỳ', 63], ['Hậu kỳ', 64], ['Tiểu cực vị', 120], ['Trung cực vị', 120], ['Đại cực vị', 120], ['Đại viên mãn', 120]],
+    tt: [['Người thường lên tới đây, Khí Trì chỉ mở rộng gấp mười lần.', 63], ['Tốc độ mỗi giây: tiểu cực vị chừng 36 mét, trung 40, đại 44, đại viên mãn 48.', 120]] },
+  { id: 'dia-cuc', ten: 'Địa Cực cảnh', nhom: 'vo', nho: [['Sơ kỳ', 211], ['Trung kỳ', 148], ['Hậu kỳ', 148], ['Tiểu cực vị', 214], ['Trung cực vị', 215], ['Đại cực vị', 190], ['Đại viên mãn', 190]],
+    tt: [['Tới bậc này mới tu luyện ra khí hải.', 183], ['Trương Nhược Trần đạt đỉnh phong sơ kỳ sau khi luyện hóa tám viên Hỏa Mạch Đan.', 211]] },
+  { id: 'thien-cuc', ten: 'Thiên Cực cảnh', nhom: 'vo', nho: [['Sơ kỳ', 288], ['Trung kỳ', 288], ['Hậu kỳ', 288], ['Tiểu cực vị', 295], ['Trung cực vị', 435], ['Đại cực vị', 295], ['Đại viên mãn', 267]],
+    tt: [['Bậc cuối trong bốn cảnh giới Võ Đạo.', 3], ['Lúc đột phá sơ kỳ thì ngưng tụ chân nguyên. Kiếp trước Trương Nhược Trần cũng chỉ được tám giọt.', 338]] },
+  { id: 'ngu-long', ten: 'Ngư Long cảnh', nhom: 'vo', nho: [['Đệ nhất biến', 360], ['Đệ nhị biến', 571], ['Đệ tam biến', 421], ['Đệ tứ biến', 533], ['Đệ ngũ biến', 638], ['Đệ lục biến', 456], ['Đệ thất biến', 435], ['Đệ bát biến', 645], ['Đệ cửu biến', 512]],
+    tt: [['Cảnh giới vượt trên Thiên Cực cảnh đại viên mãn.', 267], ['Mỗi biến là một bậc thang, qua một bậc là gần Bán Thánh thêm một bước.', 435], ['Đột phá tới đây có thể Tích Cốc, luyện linh khí trời đất làm lương thực.', 571], ['Đệ cửu biến là Lưu Ly Bảo Thể, thân thể phóng to hay thu nhỏ được mười lần.', 484]] },
+  { id: 'ban-thanh', ten: 'Bán Thánh', nhom: 'thanh', nho: [['Nhất giai', 887], ['Nhị giai', 771], ['Tam giai', 771], ['Tứ giai', 777], ['Ngũ giai', 890], ['Lục giai', 771], ['Thất giai', 888], ['Bát giai', 1002], ['Cửu giai', 1002]],
+    tt: [['Ngay cả Thánh Thể ở nhất giai cũng chỉ chống được nhị giai, gặp tam giai là thua.', 771], ['Trương Nhược Trần đột phá nhất giai Bán Thánh.', 887], ['Muốn thành Thánh phải qua Chuẩn Thánh, chịu nhiều lần Chuẩn Thánh kiếp.', 1179]] },
+  { id: 'thanh-gia', ten: 'Thánh Giả', nhom: 'thanh', nho: [['Hạ cảnh', 1191], ['Trung cảnh', 1163], ['Thượng cảnh', 1205], ['Huyền Hoàng cảnh', 1261], ['Triệt Địa cảnh', 1261], ['Thông Thiên cảnh', 1261], ['Chân Thánh', 1437], ['Chí Thánh', 1437]],
+    tt: [['Chí cảnh là cảnh giới thứ tám của Thánh Giả.', 1223], ['Tam đại Kiếm Thánh của Đông Vực cũng chỉ là Chí Thánh.', 1223]], tl: [['Cấp 54 sơ kỳ, trung kỳ ngang Chân Thánh; hậu kỳ, đỉnh phong ngang Chí Thánh.', 1437]] },
+  { id: 'thanh-vuong', ten: 'Thánh Vương', nhom: 'thanh', nho: [['Một bước', 1496], ['Hai bước', 1612], ['Ba bước', 1541], ['Bốn bước', 1583], ['Năm bước', 1730], ['Sáu bước', 1730], ['Bảy bước', 1526], ['Tám bước', 1751], ['Chín bước', 1807], ['Đạo Vực', 1807]],
+    tt: [['Chín bước Thánh Vương còn chia Quy Tắc Tiểu Thiên Địa và Quy Tắc Đại Thiên Địa.', 1807], ['Quy Tắc Đại Thiên Địa có hơn ngàn vạn đạo Thánh Đạo quy tắc.', 1807], ['Trên nữa là Đạo Vực, đã chạm tới một tia huyền diệu của Đại Thánh.', 1807]] },
+  { id: 'dai-thanh', ten: 'Đại Thánh', nhom: 'thanh', nho: [['Bất Hủ cảnh', 2579], ['Bách Gia cảnh', 2579], ['Thiên Vấn cảnh', 2579], ['Vạn Tử Nhất Sinh cảnh', 2579], ['Vô Thượng cảnh', 2579]],
+    tt: [['Đại Thánh có năm cảnh giới.', 2579], ['Trương Nhược Trần đưa nhục thân lên Đại Thánh trước.', 2233], ['Trương Nhược Trần bước vào Bách Gia cảnh.', 2322], ['Vô Thượng cảnh phải ngưng tụ Vô Thượng Pháp Thể, cho Thánh Đạo quy tắc hòa vào nhục thân.', 2749]] },
+  { id: 'bo-thien', ten: 'Bổ Thiên cảnh', nhom: 'than', nho: [['Hạ Vị Thần', 2836], ['Trung Vị Thần', 2836], ['Thượng Vị Thần', 2836]],
+    tt: [['Bậc đầu của Thần cảnh, sau đó là Thái Chân cảnh và Vô Lượng cảnh.', 2836], ['Qua thần kiếp thì bước vào Thần cảnh, khí hải dần chuyển thành thần hải.', 2878], ['Người mạnh ở Thánh cảnh khi thành thần có thể có ngay sức của Hạ Vị Thần, Trung Vị Thần.', 2729]] },
+  { id: 'thai-chan', ten: 'Thái Chân cảnh', nhom: 'than', phu: 'Đại Thần', nho: [['Thái Ất cảnh', 3088], ['Thái Bạch cảnh', 3088], ['Thái Hư cảnh', 3088]],
+    tt: [['Thần Linh đạt tới Thái Chân cảnh được gọi là Đại Thần, có thể sống mấy chục vạn năm.', 2836], ['Thái Hư cảnh sơ kỳ đánh với Thái Bạch cảnh thì mười trận thắng chín.', 3201], ['Trương Nhược Trần tự xếp mình ở Thái Ất cảnh trung kỳ.', 3149]] },
+  { id: 'vo-luong', ten: 'Vô Lượng cảnh', nhom: 'than', phu: 'Thần Vương, Thần Tôn', nho: [['Càn Khôn Vô Lượng', 3464], ['Đại Tự Tại Vô Lượng', 3464], ['Bất Diệt Vô Lượng', 3897]],
+    tt: [['Trùng kích Vô Lượng chia bốn giai đoạn, mở đầu là Tầm Lượng ở Ly Hận Thiên.', 3464], ['Thần Vương bị giam ở Càn Khôn Vô Lượng, không lên được Đại Tự Tại Vô Lượng.', 3464], ['Trương Nhược Trần đột phá Bất Diệt Vô Lượng sơ kỳ.', 3897]], tl: [['Cấp 90 ngang Bất Diệt sơ kỳ, cấp 91 ngang Bất Diệt trung kỳ.', 3620]] },
+  { id: 'thien-ton', ten: 'Thiên Tôn cấp', nhom: 'to', nho: [],
+    tt: [['Nằm giữa Bất Diệt đỉnh phong và Bán Tổ.', 3620], ['Có tên này vì từ xưa tới nay phần lớn Thiên Tôn đều ở cảnh giới này.', 3620], ['Trương Nhược Trần đã phá cảnh Thiên Tôn cấp.', 4132]], tl: [['Ngang cấp 93.', 3620]] },
+  { id: 'ban-to', ten: 'Bán Tổ', nhom: 'to', nho: [],
+    tt: [['Nửa bước chân đã qua bậc cửa Thủy Tổ. Nếu tự bạo Thần Nguyên thì Thủy Tổ cũng phải kiêng kỵ.', 4103], ['Đủ sức ghi tên vào sử sách, thật sự được gọi là tổ.', 4047]], tl: [['Ngang cấp 94.', 3620]] },
+  { id: 'thuy-to', ten: 'Thủy Tổ', nhom: 'to', nho: [['Hữu Thủy Hữu Chung', 4595], ['Thủy Chung Như Nhất', 4595], ['Thiên Thủy Kỷ Chung', 4605]],
+    tt: [['Trương Nhược Trần đột phá Thủy Tổ cảnh.', 4502], ['Lên Thủy Chung Như Nhất thì không còn cần nhiều Thiên Địa Ngũ Hành quy tắc như trước.', 4595], ['Thiên Thủy Kỷ Chung vẫn chưa thoát hẳn quy tắc trời đất, Đại Lượng Kiếp vẫn có thể giết chết.', 4605]], tl: [['Ngang cấp 95.', 3620]] },
+];
+const CG_ID = Object.fromEntries(CG.map((c, i) => [c.id, i]));
