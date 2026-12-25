@@ -1,0 +1,1602 @@
+{
+ "ten": "Già Thiên",
+ "nguon": [
+  {
+   "id": "a",
+   "ten": "Già Thiên, Thần Đông, bản tiếng Việt trên metruyenchu.com.vn",
+   "pham_vi": "chương 1–119, đọc đủ chữ"
+  },
+  {
+   "id": "b",
+   "ten": "Già Thiên, Thần Đông, bản dịch trên truyenfull.live",
+   "pham_vi": "từ chương 120 trở đi, chỉ đọc chọn lọc các chương có tả cảnh"
+  }
+ ],
+ "gioi": [
+  {
+   "id": "dia-cau",
+   "t": "Địa Cầu",
+   "p": "Cố hương của Diệp Phàm",
+   "x": -268,
+   "y": 14,
+   "z": 178,
+   "r": 15,
+   "mau": "#7fb6d8",
+   "tx": "Nhìn từ xa như một viên ngọc xanh. Truyện nói thẳng nó không lớn, còn xa mới so được với Bắc Đẩu và Tử Vi.",
+   "c": [
+    6,
+    1008
+   ],
+   "do": [
+    [
+     "Cỡ",
+     "nhỏ hơn Bắc Đẩu và Tử Vi rất nhiều",
+     [
+      1008
+     ]
+    ],
+    [
+     "Mặt Trăng cách",
+     "gần 40 vạn cây số",
+     [
+      1008
+     ]
+    ]
+   ],
+   "mh": "Bán kính vẽ trên hình là ước lượng.",
+   "canh": [
+    "thai-son"
+   ]
+  },
+  {
+   "id": "huynh-hoac",
+   "t": "Huỳnh Hoặc",
+   "p": "Sao Hỏa, chặng dừng đầu tiên",
+   "x": -196,
+   "y": -6,
+   "z": 128,
+   "r": 8,
+   "mau": "#d9774a",
+   "tx": "Hành tinh đất nâu đỏ, trống trơn. Quan tài đồng dừng ở đây nửa giờ sau khi rời Thái Sơn.",
+   "c": [
+    10,
+    12
+   ],
+   "do": [
+    [
+     "Vệ tinh",
+     "hai vệ tinh rất nhỏ",
+     [
+      13
+     ]
+    ],
+    [
+     "Từ Thái Sơn tới",
+     "khoảng nửa giờ trong quan tài",
+     [
+      12
+     ]
+    ]
+   ],
+   "mh": "Cỡ so với Địa Cầu lấy theo sao Hỏa thật (bằng 0,53 lần).",
+   "canh": [
+    "huynh-hoac"
+   ]
+  },
+  {
+   "id": "bac-dau",
+   "t": "Bắc Đẩu",
+   "p": "Năm đại vực, nơi phần lớn truyện diễn ra",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "r": 58,
+   "mau": "#e0b26a",
+   "tx": "Sinh mệnh cổ tinh mênh mông gồm Trung Châu, Đông Hoang, Tây Mạc, Nam Lĩnh và Bắc Nguyên. Chín xác rồng kéo quan tài đã rơi xuống Đông Hoang của nơi này.",
+   "c": [
+    27,
+    35,
+    829
+   ],
+   "do": [
+    [
+     "Trung Châu",
+     "rộng nhất trong năm vực",
+     [
+      35
+     ]
+    ],
+    [
+     "Đông Hoang và Tây Mạc",
+     "lớn ngang nhau",
+     [
+      35
+     ]
+    ],
+    [
+     "Tây Mạc sang Đông Hoang",
+     "bay hơn ba mươi năm",
+     [
+      35
+     ]
+    ],
+    [
+     "Giữa hai vực",
+     "từ ngàn vạn dặm trở lên",
+     [
+      829
+     ]
+    ]
+   ],
+   "mh": "Truyện chỉ nêu tên hướng (Đông, Tây, Nam, Bắc, Trung) và tương quan lớn nhỏ; đường bờ và biên giới trên quả cầu là minh họa.",
+   "canh": [
+    "cam-dia",
+    "linh-khu",
+    "tu-son",
+    "thanh-thanh",
+    "dao-tri",
+    "bat-tu-son",
+    "trung-chau",
+    "nam-linh",
+    "tu-di",
+    "bac-nguyen"
+   ]
+  },
+  {
+   "id": "tu-vi",
+   "t": "Tử Vi",
+   "p": "Cổ tinh màu tím",
+   "x": 214,
+   "y": 24,
+   "z": -142,
+   "r": 61,
+   "mau": "#c79be0",
+   "tx": "Tinh cầu lớn tỏa ánh tím ở trung tâm tinh vực. Nhìn từ hình khắc đồng, nó nằm phía trước Bắc Đẩu Thất Tinh và sáng nhất trời. Trong vực còn có vực, quốc gia vô tận.",
+   "c": [
+    26,
+    767,
+    770
+   ],
+   "do": [
+    [
+     "Cỡ",
+     "không thua Bắc Đẩu",
+     [
+      1008,
+      1206
+     ]
+    ],
+    [
+     "Một lần truyền tống",
+     "trên tám trăm vạn dặm",
+     [
+      770
+     ]
+    ],
+    [
+     "Tường Thiên Nguyên Thành",
+     "cao hơn trăm thước",
+     [
+      770
+     ]
+    ]
+   ],
+   "mh": "Hình lục địa trên quả cầu là minh họa.",
+   "canh": [
+    "thang-coc"
+   ]
+  },
+  {
+   "id": "vinh-hang",
+   "t": "Vĩnh Hằng",
+   "p": "Tinh vực có văn minh cơ giáp",
+   "x": -74,
+   "y": -30,
+   "z": -300,
+   "r": 57,
+   "mau": "#f0cf9a",
+   "tx": "Đại tinh không thua Bắc Đẩu, cũng không thua Tử Vi. Quanh nó còn vài tiểu tinh có sinh mệnh, là nơi phụ thuộc của Vĩnh Hằng Quốc Độ.",
+   "c": [
+    1206,
+    1242
+   ],
+   "do": [
+    [
+     "Cỡ",
+     "ngang Bắc Đẩu và Tử Vi",
+     [
+      1206
+     ]
+    ],
+    [
+     "So với Tiên Vũ Tinh",
+     "lớn hơn không biết bao nhiêu lần",
+     [
+      1242
+     ]
+    ]
+   ],
+   "mh": "Hình lục địa trên quả cầu là minh họa.",
+   "canh": [
+    "nguyen-thanh"
+   ]
+  },
+  {
+   "id": "tien-vu",
+   "t": "Tiên Vũ Tinh",
+   "p": "Tiểu tinh của tộc Tề",
+   "x": -176,
+   "y": -14,
+   "z": -286,
+   "r": 17,
+   "mau": "#e8c7a0",
+   "tx": "Một tiểu tinh có sinh mệnh thuộc Vĩnh Hằng, nơi có Tề gia và băng Thiên Đường. Nhỏ hơn Vĩnh Hằng chủ tinh rất nhiều.",
+   "c": [
+    1206,
+    1242
+   ],
+   "do": [
+    [
+     "Cỡ",
+     "nhỏ hơn Vĩnh Hằng nhiều lần",
+     [
+      1242
+     ]
+    ]
+   ],
+   "mh": "Bề mặt tinh cầu là minh họa.",
+   "canh": []
+  },
+  {
+   "id": "nhan-toc",
+   "t": "Nhân tộc đệ nhất quan",
+   "p": "Cự thành giữa tinh không",
+   "x": 128,
+   "y": 26,
+   "z": -352,
+   "r": 20,
+   "mau": "#c9b08c",
+   "loai": "thanh",
+   "tx": "Cửa ải đầu của con đường thí luyện mạnh nhất Nhân tộc. Mọi cổ lộ nhỏ đổ về đây như về một con đập lớn.",
+   "c": [
+    1318
+   ],
+   "do": [
+    [
+     "Mở cửa",
+     "nửa năm một lần",
+     [
+      1318
+     ]
+    ],
+    [
+     "Người tới một đợt",
+     "khoảng 437",
+     [
+      1318
+     ]
+    ]
+   ],
+   "mh": "Truyện không nêu kích thước thành; độ lớn trên hình là minh họa.",
+   "canh": [
+    "nhan-toc"
+   ]
+  },
+  {
+   "id": "hoang-kim",
+   "t": "Hoàng Kim Thất Thành",
+   "p": "Thành vàng trên cổ lộ hoang phế",
+   "x": 282,
+   "y": 52,
+   "z": -372,
+   "r": 17,
+   "mau": "#ffce5c",
+   "loai": "thanh-vang",
+   "tx": "Một trong mấy tòa cổ thành hiếm hoi còn nguyên trên cổ lộ hoàng kim. Các thành khác đã bị sinh linh cường đại hủy diệt.",
+   "c": [
+    1476
+   ],
+   "do": [
+    [
+     "Sức chứa",
+     "mấy chục vạn tu sĩ cùng lúc",
+     [
+      1476
+     ]
+    ]
+   ],
+   "mh": "Vị trí trên đường là minh họa.",
+   "canh": [
+    "hoang-kim"
+   ]
+  },
+  {
+   "id": "ky-di",
+   "t": "Thế giới kỳ dị",
+   "p": "Nơi truyện khép lại",
+   "x": 66,
+   "y": 104,
+   "z": -560,
+   "r": 24,
+   "mau": "#fff0cf",
+   "loai": "cua-sang",
+   "tx": "Đoạn cuối, đoàn người theo tiên lộ bước vào một thế giới kỳ dị. Tiên vực khi ấy đã không còn tiên.",
+   "c": [
+    1895
+   ],
+   "do": [],
+   "mh": "Truyện không tả hình dáng nơi này; cánh cửa ánh sáng là minh họa.",
+   "canh": []
+  }
+ ],
+ "vuc": [
+  {
+   "id": "dong-hoang",
+   "t": "Đông Hoang",
+   "lon": 56,
+   "lat": 2,
+   "tx": "Người phàm sống mấy chục đời cũng khó đi khắp. Riêng nước Yến dài 2.000 dặm, rộng 3.000 dặm mà chỉ như giọt nước trong biển.",
+   "c": [
+    35
+   ],
+   "canh": [
+    "cam-dia",
+    "linh-khu",
+    "tu-son",
+    "thanh-thanh",
+    "dao-tri",
+    "bat-tu-son"
+   ]
+  },
+  {
+   "id": "trung-chau-v",
+   "t": "Trung Châu",
+   "lon": 0,
+   "lat": 4,
+   "tx": "Vực rộng nhất, cổ xưa và thần bí nhất. Kỳ Sĩ Phủ chọn người tài khắp năm vực ở đây.",
+   "c": [
+    35,
+    611
+   ],
+   "canh": [
+    "trung-chau"
+   ]
+  },
+  {
+   "id": "tay-mac",
+   "t": "Tây Mạc",
+   "lon": -56,
+   "lat": 2,
+   "tx": "Đất Phật, lớn ngang Đông Hoang. Tu Di Sơn nằm ở đây.",
+   "c": [
+    35,
+    612,
+    1567
+   ],
+   "canh": [
+    "tu-di"
+   ]
+  },
+  {
+   "id": "nam-linh-v",
+   "t": "Nam Lĩnh",
+   "lon": 4,
+   "lat": -45,
+   "tx": "Núi non trùng điệp, khắp nơi là cổ mạch, yêu tộc đông hơn các vực khác.",
+   "c": [
+    829,
+    834
+   ],
+   "canh": [
+    "nam-linh"
+   ]
+  },
+  {
+   "id": "bac-nguyen-v",
+   "t": "Bắc Nguyên",
+   "lon": -4,
+   "lat": 44,
+   "tx": "Đại thảo nguyên không giới hạn, tám phần mười hoang vu.",
+   "c": [
+    841
+   ],
+   "canh": [
+    "bac-nguyen"
+   ]
+  },
+  {
+   "id": "bac-cuc",
+   "t": "Băng Nguyên Bắc Cực",
+   "lon": 10,
+   "lat": 74,
+   "tx": "Băng trắng xóa không thấy cuối. Giữa Bắc Cực có giếng sâu hơn ba ngàn trượng dẫn xuống cửa đá đề hai chữ Tiên Phủ.",
+   "c": [
+    1584
+   ],
+   "canh": []
+  }
+ ],
+ "duong": [
+  {
+   "t": "Tinh không cổ lộ",
+   "qua": [
+    "dia-cau",
+    "huynh-hoac",
+    "bac-dau"
+   ],
+   "c": [
+    8,
+    26
+   ]
+  },
+  {
+   "t": "Bắc Đẩu đi Tử Vi",
+   "qua": [
+    "bac-dau",
+    "tu-vi"
+   ],
+   "c": [
+    759,
+    767
+   ]
+  },
+  {
+   "t": "Đăng Thiên Lộ",
+   "qua": [
+    "bac-dau",
+    "vinh-hang",
+    "nhan-toc"
+   ],
+   "c": [
+    1202,
+    1206,
+    1317
+   ]
+  },
+  {
+   "t": "Cổ lộ hoàng kim",
+   "qua": [
+    "nhan-toc",
+    "hoang-kim"
+   ],
+   "c": [
+    1476
+   ]
+  },
+  {
+   "t": "Tiên lộ",
+   "qua": [
+    "hoang-kim",
+    "ky-di"
+   ],
+   "c": [
+    1895
+   ]
+  }
+ ],
+ "canh": [
+  {
+   "id": "thai-son",
+   "g": "dia-cau",
+   "t": "Thái Sơn",
+   "p": "Nơi chín con rồng kéo quan tài đáp xuống",
+   "cong": [
+    98,
+    -92,
+    -30,
+    -215
+   ],
+   "nuoc": 26,
+   "tx": "Hoàng hôn đỏ như máu, chín xác rồng đen kéo quan tài đồng hạ xuống Ngọc Hoàng đỉnh.",
+   "c": [
+    6,
+    7
+   ],
+   "mh": "Độ cao núi thu lại khoảng hai phần ba cho vừa cảnh; vị trí nhà cửa ở Đại miếu là minh họa.",
+   "noi": [
+    {
+     "id": "dinh",
+     "t": "Ngọc Hoàng đỉnh",
+     "x": 0,
+     "z": -200,
+     "to": 1,
+     "tx": "Đỉnh Thái Sơn, nứt ra nhiều khe lớn khi quan tài rơi. Đứng đây nhìn thấy Hoàng Hà.",
+     "c": [
+      6,
+      7
+     ]
+    },
+    {
+     "id": "quan",
+     "t": "Quan tài đồng và chín xác rồng",
+     "x": -30,
+     "z": -215,
+     "to": 1,
+     "tx": "Mỗi xác rồng dài trăm mét, vảy đen, sừng ánh tím. Quan tài dài 20 mét, rộng hơn 8 mét, cao 8–9 mét.",
+     "c": [
+      1,
+      9,
+      10
+     ]
+    },
+    {
+     "id": "dan",
+     "t": "Tế đàn năm màu",
+     "x": -30,
+     "z": -190,
+     "tx": "Đàn lớn bằng đá năm màu dưới hố sâu, đỡ quan tài mà không vỡ. Quanh đó còn mấy chục đàn nhỏ.",
+     "c": [
+      7
+     ]
+    },
+    {
+     "id": "lo",
+     "t": "Đăng Thiên Lộ",
+     "x": 0,
+     "z": 640,
+     "tx": "Con đường dài 10 cây số từ chân núi lên đỉnh.",
+     "c": [
+      6
+     ]
+    },
+    {
+     "id": "mieu",
+     "t": "Đại miếu",
+     "x": 0,
+     "z": 1500,
+     "to": 1,
+     "tx": "Hành cung của đế vương ở chân núi, điểm đầu trục Địa phủ, nhân gian, thiên đường.",
+     "c": [
+      6
+     ]
+    },
+    {
+     "id": "hoang-ha",
+     "t": "Hoàng Hà",
+     "x": -600,
+     "z": -1690,
+     "nuoc": 1,
+     "tx": "Thái Sơn được Hoàng Hà và Vấn Hà vờn quanh.",
+     "c": [
+      6
+     ]
+    },
+    {
+     "id": "van-ha",
+     "t": "Vấn Hà",
+     "x": 900,
+     "z": 1880,
+     "nuoc": 1,
+     "tx": "Con sông ở phía kia chân núi.",
+     "c": [
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "huynh-hoac",
+   "g": "huynh-hoac",
+   "t": "Đại Lôi Âm Tự",
+   "p": "Phế tích Thiên Cung trên sao Hỏa",
+   "cong": [
+    70,
+    150,
+    -10,
+    -40
+   ],
+   "nuoc": null,
+   "tx": "Đất nâu đỏ mênh mông, đá lớn rải rác. Cuối phế tích là một ngôi miếu nhỏ và cây bồ đề còn sáu lá xanh.",
+   "c": [
+    10,
+    13,
+    14
+   ],
+   "mh": "Hình từng bức tường đổ trong phế tích là minh họa.",
+   "noi": [
+    {
+     "id": "dan",
+     "t": "Tế đàn năm màu",
+     "x": 0,
+     "z": 0,
+     "to": 1,
+     "tx": "Đàn đá khổng lồ bị cát vùi, bây giờ ngang bằng mặt đất. Quan tài và chín xác rồng nằm trên đó.",
+     "c": [
+      11
+     ]
+    },
+    {
+     "id": "phe",
+     "t": "Thiên Cung di chỉ",
+     "x": 60,
+     "z": -600,
+     "to": 1,
+     "tx": "Phế tích của dãy cung điện nối liền không dứt, nền bằng cự thạch.",
+     "c": [
+      13
+     ]
+    },
+    {
+     "id": "tu",
+     "t": "Đại Lôi Âm Tự",
+     "x": 0,
+     "z": -1000,
+     "to": 1,
+     "tx": "Miếu cổ chỉ một gian, trong có tượng phật đá và ngọn đèn đồng xanh. Cách tế đàn khoảng một ngàn mét.",
+     "c": [
+      14,
+      16
+     ]
+    },
+    {
+     "id": "bo-de",
+     "t": "Cây bồ đề cổ thụ",
+     "x": 34,
+     "z": -978,
+     "tx": "Sáu bảy người ôm không xuể, thân rỗng, chỉ còn sáu lá xanh trong như ngọc.",
+     "c": [
+      13,
+      15
+     ]
+    },
+    {
+     "id": "ngac",
+     "t": "Địa cung Ngạc Tổ",
+     "x": -70,
+     "z": -1060,
+     "tx": "Nơi trấn áp Ngạc Tổ, ngay dưới nền Đại Lôi Âm Tự.",
+     "c": [
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cam-dia",
+   "g": "bac-dau",
+   "v": "dong-hoang",
+   "t": "Thái Cổ cấm địa",
+   "p": "Chín thánh sơn quanh vực sâu, nước Yến",
+   "cong": [
+    260,
+    900,
+    0,
+    -300
+   ],
+   "nuoc": 14,
+   "tx": "Một trong bảy cấm địa sinh mệnh của Đông Hoang. Chín thánh sơn nối nhau vây thành vực sâu, bên dưới là Hoang.",
+   "c": [
+    34,
+    35,
+    87,
+    99
+   ],
+   "mh": "Rừng nguyên thủy rộng 800 dặm được thu gọn quanh chín ngọn núi. Bản dịch khác gọi nơi này là Hoang Cổ cấm địa.",
+   "noi": [
+    {
+     "id": "vuc",
+     "t": "Vực sâu",
+     "x": 0,
+     "z": -300,
+     "to": 1,
+     "tx": "Xác rồng và quan tài đã rơi xuống đây. Ban đêm hắc vụ phun lên che kín trăng sao.",
+     "c": [
+      27,
+      29
+     ]
+    },
+    {
+     "id": "thanh-son",
+     "t": "Chín thánh sơn",
+     "x": 0,
+     "z": -850,
+     "to": 1,
+     "tx": "Mỗi ngọn có một thần tuyền và một loại thánh quả. Không quá cao nhưng khí thế đè nén.",
+     "c": [
+      34,
+      87,
+      107
+     ]
+    },
+    {
+     "id": "suoi",
+     "t": "Thần tuyền và thánh quả",
+     "x": 470,
+     "z": -80,
+     "tx": "Hồ suối một mét vuông, quanh có hơn mười cây nhỏ cao nửa mét, quả đỏ cỡ trứng gà.",
+     "c": [
+      28
+     ]
+    },
+    {
+     "id": "ho-den",
+     "t": "Hồ đen",
+     "x": -1080,
+     "z": 820,
+     "nuoc": 1,
+     "tx": "Nước đen như mực, phẳng như sắt. Đất quanh hồ không mọc nổi cọng cỏ.",
+     "c": [
+      32,
+      459
+     ]
+    },
+    {
+     "id": "rung",
+     "t": "Rừng nguyên thủy tám trăm dặm",
+     "x": 1050,
+     "z": 560,
+     "tx": "Khu rừng nguyên thủy rộng hơn 800 dặm bao quanh cấm địa.",
+     "c": [
+      86,
+      459
+     ]
+    }
+   ]
+  },
+  {
+   "id": "linh-khu",
+   "g": "bac-dau",
+   "v": "dong-hoang",
+   "t": "Linh Khư Động Thiên",
+   "p": "Tiên môn đầu tiên, nước Yến",
+   "cong": [
+    120,
+    1180,
+    -60,
+    300
+   ],
+   "nuoc": 40,
+   "tx": "Tiên sơn trong sương, thác lớn dài ngàn mét đổ từ núi cao, tiên hạc bay múa, lầu các ẩn trong cây.",
+   "c": [
+    37,
+    38
+   ],
+   "mh": "Khoảng cách từ sơn môn tới phế tích được rút gọn.",
+   "noi": [
+    {
+     "id": "mon",
+     "t": "Sơn môn Linh Khư",
+     "x": 0,
+     "z": 1000,
+     "to": 1,
+     "tx": "Tảng đá xanh lớn khắc hai chữ cổ Linh Khư, phía sau là tiên vụ mờ ảo.",
+     "c": [
+      37
+     ]
+    },
+    {
+     "id": "thac",
+     "t": "Thác ngàn mét",
+     "x": -330,
+     "z": -60,
+     "to": 1,
+     "tx": "Dải lụa trắng dài ngàn mét, tiếng như vạn ngựa phi.",
+     "c": [
+      38
+     ]
+    },
+    {
+     "id": "nhai",
+     "t": "Linh Khư Nhai",
+     "x": 420,
+     "z": 180,
+     "to": 1,
+     "tx": "Vách núi nơi đệ tử tụ lại nghe giảng huyền pháp.",
+     "c": [
+      40
+     ]
+    },
+    {
+     "id": "nui-lua",
+     "t": "Phần mộ Yêu Đế",
+     "x": 1330,
+     "z": -1290,
+     "to": 1,
+     "tx": "Sâu trong phế tích, cổ kiến trúc vây quanh một núi lửa. Từ miệng núi trồi lên cổ điện bằng ngũ sắc thần ngọc.",
+     "c": [
+      54,
+      55
+     ]
+    },
+    {
+     "id": "phe",
+     "t": "Phế tích nguyên thủy",
+     "x": 900,
+     "z": -760,
+     "tx": "Nền đá và ngói vỡ lẫn trong cây cỏ, càng vào sâu càng nguy hiểm.",
+     "c": [
+      49,
+      53
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tu-son",
+   "g": "bac-dau",
+   "v": "dong-hoang",
+   "t": "Tử Sơn",
+   "p": "Chín rồng cùng bảo vệ một châu, Bắc Vực",
+   "cong": [
+    420,
+    980,
+    0,
+    -420
+   ],
+   "nuoc": null,
+   "tx": "Ngọn núi tím dựng như thanh kiếm chỉ lên trời. Chín dãy núi như sừng rồng đều hướng về nó.",
+   "c": [
+    194
+   ],
+   "mh": "Truyện không nêu độ cao Tử Sơn; độ cao trên hình là minh họa.",
+   "noi": [
+    {
+     "id": "nui",
+     "t": "Tử Sơn",
+     "x": 0,
+     "z": -420,
+     "to": 1,
+     "tx": "Mọi thứ trong vòng mười dặm, thậm chí trăm dặm, đều liên quan tới ngọn núi này.",
+     "c": [
+      194
+     ]
+    },
+    {
+     "id": "long",
+     "t": "Chín long mạch",
+     "x": -900,
+     "z": -900,
+     "to": 1,
+     "tx": "Chín dãy núi quanh co, nguy nga, cùng quay về Tử Sơn.",
+     "c": [
+      194
+     ]
+    },
+    {
+     "id": "lang",
+     "t": "Thôn trại",
+     "x": 1180,
+     "z": 1010,
+     "tx": "Làng nhà đá của Trương Ngũ Gia. Tổ tông đầu tiên của họ Trương là một Nguyên Thiên Sư.",
+     "c": [
+      194,
+      195
+     ]
+    },
+    {
+     "id": "mo",
+     "t": "Cổ mỏ",
+     "x": -1020,
+     "z": 860,
+     "tx": "Mỏ nguyên cổ cách thôn trại hơn trăm dặm.",
+     "c": [
+      194
+     ]
+    },
+    {
+     "id": "dat-do",
+     "t": "Hoang mạc đất đỏ",
+     "x": 300,
+     "z": 1650,
+     "tx": "Đất đỏ, đá đỏ, ngàn dặm không thấy bóng người, chỉ có núi đá trụi.",
+     "c": [
+      183
+     ]
+    }
+   ]
+  },
+  {
+   "id": "thanh-thanh",
+   "g": "bac-dau",
+   "v": "dong-hoang",
+   "t": "Thánh Thành",
+   "p": "Cự thành từng lơ lửng giữa trời, Bắc Vực",
+   "cong": [
+    0,
+    1330,
+    0,
+    0
+   ],
+   "nuoc": 22,
+   "tx": "Tường thành như thương long nằm ngang, bóng như đúc bằng đồng. Đi bộ qua thành mất trọn một ngày.",
+   "c": [
+    332
+   ],
+   "mh": "Thành thu nhỏ còn khoảng 1,8 km; vị trí từng phường trong thành là minh họa.",
+   "noi": [
+    {
+     "id": "cua",
+     "t": "Cửa thành",
+     "x": 0,
+     "z": 930,
+     "to": 1,
+     "tx": "Cửa thành cao tới trăm thước.",
+     "c": [
+      332
+     ]
+    },
+    {
+     "id": "tuong",
+     "t": "Tường thành thương long",
+     "x": -880,
+     "z": 300,
+     "tx": "Liên miên không dứt, sáng ánh kim loại như đúc bằng đồng.",
+     "c": [
+      332
+     ]
+    },
+    {
+     "id": "thach",
+     "t": "Đổ thạch phường",
+     "x": -330,
+     "z": 250,
+     "to": 1,
+     "tx": "Nơi các thánh địa mở phường cắt đá tìm nguyên, có thạch phường của Đạo Nhất thánh địa.",
+     "c": [
+      332
+     ]
+    },
+    {
+     "id": "khuyet",
+     "t": "Thánh Chủ Khuyết",
+     "x": 0,
+     "z": -250,
+     "to": 1,
+     "tx": "Một trong những tòa lâu lớn trong thành, cùng Tiên Nhân Lâu, Phong Nguyệt Cung, Yêu Vương Các.",
+     "c": [
+      332
+     ]
+    },
+    {
+     "id": "am",
+     "t": "Diệu Dục Am",
+     "x": 410,
+     "z": 130,
+     "tx": "Lầu quỳnh điện ngọc trong mây mù bên Diệu Dục Hồ, một trong mười nơi phong nguyệt lớn của thành. An Diệu Y xuất thân từ đây.",
+     "c": [
+      333
+     ]
+    },
+    {
+     "id": "ho",
+     "t": "Hồ lam",
+     "x": -1420,
+     "z": -360,
+     "nuoc": 1,
+     "tx": "Hồ nước rất lớn màu xanh lam gần thành.",
+     "c": [
+      332
+     ]
+    },
+    {
+     "id": "oc",
+     "t": "Ốc đảo trăm năm mươi dặm",
+     "x": 1330,
+     "z": 700,
+     "tx": "Trong vòng 150 dặm quanh thành cây cối tươi tốt, ra ngoài lại là hoang mạc đỏ.",
+     "c": [
+      183,
+      332
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dao-tri",
+   "g": "bac-dau",
+   "v": "dong-hoang",
+   "t": "Cổ Dao Trì",
+   "p": "Tiên hồ của Tây Hoàng Mẫu, Bắc Vực",
+   "cong": [
+    330,
+    820,
+    -40,
+    -60
+   ],
+   "nuoc": 60,
+   "tx": "Nước hồ ấm, trong như ngọc, linh khí gần như tụ thành nước. Cung khuyết bằng ngọc trơn bóng ở khắp nơi giữa rừng xanh.",
+   "c": [
+    249
+   ],
+   "mh": "Số lượng và vị trí cung điện quanh hồ là minh họa.",
+   "noi": [
+    {
+     "id": "ho",
+     "t": "Tiên hồ",
+     "x": 0,
+     "z": 0,
+     "to": 1,
+     "nuoc": 1,
+     "tx": "Lặn gần trăm thước mới tới đáy. Trong hồ không có cá, không san hô.",
+     "c": [
+      249
+     ]
+    },
+    {
+     "id": "cung",
+     "t": "Cung ngọc Dao Trì",
+     "x": -60,
+     "z": -640,
+     "to": 1,
+     "tx": "Cung điện ghép từ khối ngọc, bụi không bám được.",
+     "c": [
+      249
+     ]
+    },
+    {
+     "id": "duoc",
+     "t": "Dược điền",
+     "x": 640,
+     "z": 330,
+     "tx": "Ruộng thuốc của thánh địa, đã bị đào trống khi Dao Trì rút đi.",
+     "c": [
+      249
+     ]
+    },
+    {
+     "id": "da",
+     "t": "Dãy núi đá không ngọn cỏ",
+     "x": -1500,
+     "z": -900,
+     "to": 1,
+     "tx": "Vách đá dựng đứng bao quanh, trên vách còn tranh khắc.",
+     "c": [
+      249
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bat-tu-son",
+   "g": "bac-dau",
+   "v": "dong-hoang",
+   "t": "Bất Tử Sơn",
+   "p": "108 ngọn núi đen, Trung Vực",
+   "cong": [
+    240,
+    1420,
+    0,
+    -100
+   ],
+   "nuoc": null,
+   "tx": "Một trăm lẻ tám ngọn núi đen như mực vây quanh vùng mật địa đầy hắc vụ. Tương truyền chỉ Hư Không Đại Đế từng vào được.",
+   "c": [
+    1255
+   ],
+   "mh": "Cách xếp 108 ngọn thành ba vòng là minh họa.",
+   "noi": [
+    {
+     "id": "mat",
+     "t": "Mật địa trung tâm",
+     "x": 0,
+     "z": -100,
+     "to": 1,
+     "tx": "Hắc vụ dày đặc che kín phần giữa.",
+     "c": [
+      1255
+     ]
+    },
+    {
+     "id": "nui",
+     "t": "108 hắc sơn",
+     "x": -760,
+     "z": -300,
+     "to": 1,
+     "tx": "Ngọn nào cũng nguy nga thông thiên, thân núi đen như mực.",
+     "c": [
+      1255
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trung-chau",
+   "g": "bac-dau",
+   "v": "trung-chau-v",
+   "t": "Kỳ Sĩ Phủ",
+   "p": "Linh Sơn và Hóa Tiên Trì, Trung Châu",
+   "cong": [
+    260,
+    1280,
+    -120,
+    60
+   ],
+   "nuoc": 36,
+   "tx": "Kỳ Sĩ Phủ nằm trong Linh Sơn, thác bạc đổ như rồng bay, trời quang mây tạnh như chốn thế ngoại.",
+   "c": [
+    611
+   ],
+   "mh": "Kỳ Sĩ Phủ, Hóa Tiên Trì và Tần Lĩnh ở ba nơi khác nhau của Trung Châu, ở đây gom vào một cảnh.",
+   "noi": [
+    {
+     "id": "phu",
+     "t": "Kỳ Sĩ Phủ",
+     "x": -60,
+     "z": 330,
+     "to": 1,
+     "tx": "Nơi chọn kỳ tài khắp năm vực. Có người vượt mấy ngàn vạn dặm tới dự.",
+     "c": [
+      611
+     ]
+    },
+    {
+     "id": "thac",
+     "t": "Thác bạc Linh Sơn",
+     "x": -420,
+     "z": -180,
+     "to": 1,
+     "tx": "Thác màu bạc như rồng bay xuống.",
+     "c": [
+      611
+     ]
+    },
+    {
+     "id": "tri",
+     "t": "Hóa Tiên Trì",
+     "x": 1060,
+     "z": -900,
+     "to": 1,
+     "tx": "Hồ như ngọc trên đỉnh núi lớn, mây màu trải rộng. Tới gần không ai bay được.",
+     "c": [
+      704
+     ]
+    },
+    {
+     "id": "tan",
+     "t": "Tần Lĩnh",
+     "x": -1300,
+     "z": -1300,
+     "to": 1,
+     "tx": "Long mạch biết di động, cổ huyệt dưới chân núi phun tinh khí.",
+     "c": [
+      704
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nam-linh",
+   "g": "bac-dau",
+   "v": "nam-linh-v",
+   "t": "Yêu Hoàng Điện",
+   "p": "Núi rừng và Hoàng Thành, Nam Lĩnh",
+   "cong": [
+    90,
+    1330,
+    0,
+    200
+   ],
+   "nuoc": 30,
+   "tx": "Núi cao trùng điệp xanh mờ. Hoàng Thành men theo núi đồi như tổ phượng hoàng, Yêu Hoàng Điện như treo trên chín tầng trời.",
+   "c": [
+    834
+   ],
+   "mh": "Khoảng cách từ Hoàng Thành tới Yêu Hoàng Điện được rút gọn; truyện chỉ nói không xa.",
+   "noi": [
+    {
+     "id": "thanh",
+     "t": "Hoàng Thành",
+     "x": 0,
+     "z": 420,
+     "to": 1,
+     "tx": "Tường thành tránh núi, vòng đồi, giống tổ phượng. Trong thành có ngọn núi thấp hình phượng hoàng.",
+     "c": [
+      834
+     ]
+    },
+    {
+     "id": "dien",
+     "t": "Yêu Hoàng Điện",
+     "x": -40,
+     "z": -980,
+     "to": 1,
+     "tx": "Trọng địa thần thánh của yêu tộc, không rộng lắm nhưng như treo trên trời, nằm sâu trong cổ mạch.",
+     "c": [
+      834
+     ]
+    },
+    {
+     "id": "may",
+     "t": "Cổ thụ và dây mây rồng",
+     "x": -950,
+     "z": -150,
+     "tx": "Dây mây cổ to đáng sợ, như rồng xanh quấn quanh núi.",
+     "c": [
+      834
+     ]
+    },
+    {
+     "id": "cao",
+     "t": "Cao nguyên đá đỏ",
+     "x": 1450,
+     "z": -500,
+     "to": 1,
+     "tx": "Vùng cao nguyên hoang vu đầy nham thạch đỏ thẫm, còn đạo quan đổ nát.",
+     "c": [
+      829
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tu-di",
+   "g": "bac-dau",
+   "v": "tay-mac",
+   "t": "Tu Di Sơn",
+   "p": "Phật sơn chọc trời, Tây Mạc",
+   "cong": [
+    330,
+    1560,
+    0,
+    -200
+   ],
+   "nuoc": 18,
+   "tx": "Tu Di Sơn quá lớn, đỉnh lấp trong trời. Dưới chân là Bát Công Đức Hải, trên sườn có thác bạc và cổ miếu.",
+   "c": [
+    1567
+   ],
+   "mh": "Truyện ghi tương truyền cao 84.000 do tuần nhưng tự nhận là khoa trương; trên hình núi cao khoảng 1.900 mét. Sa mạc quanh núi suy từ tên Tây Mạc.",
+   "noi": [
+    {
+     "id": "nui",
+     "t": "Tu Di Sơn",
+     "x": 0,
+     "z": -200,
+     "to": 1,
+     "tx": "Ánh bạc bốc hơi từng đợt, hào quang vàng mờ. Chuông ngân xa hàng vạn dặm.",
+     "c": [
+      1567
+     ]
+    },
+    {
+     "id": "tu",
+     "t": "Đại Lôi Âm Tự",
+     "x": 0,
+     "z": -240,
+     "to": 1,
+     "tx": "Nằm trên đỉnh, bị vách núi che khuất.",
+     "c": [
+      1567
+     ]
+    },
+    {
+     "id": "mieu",
+     "t": "Cổ Miếu",
+     "x": 250,
+     "z": 250,
+     "to": 1,
+     "tx": "Ngôi miếu lộ ra giữa sườn núi.",
+     "c": [
+      1567
+     ]
+    },
+    {
+     "id": "hai",
+     "t": "Bát Công Đức Hải",
+     "x": -760,
+     "z": 560,
+     "to": 1,
+     "nuoc": 1,
+     "tx": "Hồ bao quanh chân núi, còn gọi Thất Bảo Trì.",
+     "c": [
+      1567
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bac-nguyen",
+   "g": "bac-dau",
+   "v": "bac-nguyen-v",
+   "t": "Vương gia Bắc Nguyên",
+   "p": "Đại thảo nguyên không giới hạn",
+   "cong": [
+    260,
+    1180,
+    0,
+    0
+   ],
+   "nuoc": 12,
+   "tx": "Thảo nguyên tiêu điều dưới bầu trời xám, có khi đi mười mấy năm không gặp người. Diệp Phàm dẫn quân tới đây đánh Vương gia.",
+   "c": [
+    841
+   ],
+   "mh": "Truyện không tả thành của Vương gia ở đoạn đã đọc; dáng thành và lều trại là minh họa.",
+   "noi": [
+    {
+     "id": "vuong",
+     "t": "Vương gia",
+     "x": 0,
+     "z": -120,
+     "to": 1,
+     "tx": "Thế gia thái cổ ở Bắc Nguyên, gia tộc của Bắc Đế Vương Đằng.",
+     "c": [
+      704,
+      756,
+      841
+     ]
+    },
+    {
+     "id": "co",
+     "t": "Đại thảo nguyên",
+     "x": 950,
+     "z": 760,
+     "to": 1,
+     "tx": "Tám phần mười mặt đất hoang vu, sói và ác thú lui tới.",
+     "c": [
+      841
+     ]
+    }
+   ]
+  },
+  {
+   "id": "thang-coc",
+   "g": "tu-vi",
+   "t": "Thang Cốc",
+   "p": "Phù Tang thần thụ giữa Bắc Hải",
+   "cong": [
+    250,
+    560,
+    0,
+    -60
+   ],
+   "nuoc": 30,
+   "tx": "Thang Cốc từng ở Đông Hải, biến mất rồi hiện ra giữa Bắc Hải nước đen. Tương truyền Thái Dương Cổ Hoàng tọa hóa ở đây.",
+   "c": [
+    788
+   ],
+   "mh": "Hình dáng thung lũng và số đảo là minh họa.",
+   "noi": [
+    {
+     "id": "phu-tang",
+     "t": "Phù Tang thần thụ",
+     "x": 0,
+     "z": -60,
+     "to": 1,
+     "tx": "Cành như hoàng kim, bắt nguồn từ Bất Tử Thần Thụ.",
+     "c": [
+      788
+     ]
+    },
+    {
+     "id": "coc",
+     "t": "Thang Cốc",
+     "x": -170,
+     "z": 120,
+     "to": 1,
+     "tx": "Thần địa của Thái Dương, nơi tộc Kim Ô tìm tới.",
+     "c": [
+      788
+     ]
+    },
+    {
+     "id": "bac-hai",
+     "t": "Bắc Hải",
+     "x": 900,
+     "z": 900,
+     "to": 1,
+     "nuoc": 1,
+     "tx": "Biển nước đen ngòm.",
+     "c": [
+      788
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nguyen-thanh",
+   "g": "vinh-hang",
+   "t": "Nguyên Thành",
+   "p": "Cự thành cổ của Vĩnh Hằng chủ tinh",
+   "cong": [
+    0,
+    1240,
+    0,
+    -100
+   ],
+   "nuoc": 24,
+   "tx": "Cổ bảo, thủy tinh thành, vườn cây và biệt thự hiện đại nằm cạnh nhau. Thành chưa từng có nhà cao tầng.",
+   "c": [
+    1242
+   ],
+   "mh": "Quy hoạch đường phố là minh họa.",
+   "noi": [
+    {
+     "id": "dau",
+     "t": "Giác đấu trường",
+     "x": 0,
+     "z": -160,
+     "to": 1,
+     "tx": "Nơi vương hầu và các gia tộc cổ xem Diệp Phàm giao đấu.",
+     "c": [
+      1242
+     ]
+    },
+    {
+     "id": "thuy",
+     "t": "Thủy tinh thành",
+     "x": -560,
+     "z": -420,
+     "to": 1,
+     "tx": "Khu kiến trúc bằng thủy tinh.",
+     "c": [
+      1242
+     ]
+    },
+    {
+     "id": "bao",
+     "t": "Cổ bảo",
+     "x": 620,
+     "z": -460,
+     "to": 1,
+     "tx": "Lâu đài cổ có từ thời thượng cổ.",
+     "c": [
+      1242
+     ]
+    },
+    {
+     "id": "bien",
+     "t": "Biển quảng cáo lớn",
+     "x": 330,
+     "z": 420,
+     "tx": "Quảng cáo trận đấu treo khắp thành, cạnh rạp hát hiện đại.",
+     "c": [
+      1242
+     ]
+    },
+    {
+     "id": "mon",
+     "t": "Tinh môn",
+     "x": -420,
+     "z": 620,
+     "to": 1,
+     "tx": "Cổng truyền tống do Tề tộc dựng để Diệp Phàm sang đây.",
+     "c": [
+      1242
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nhan-toc",
+   "g": "nhan-toc",
+   "t": "Nhân tộc đệ nhất thành",
+   "p": "Cửa ải thứ nhất trên đường thí luyện",
+   "cong": [
+    0,
+    1000,
+    0,
+    0
+   ],
+   "nuoc": null,
+   "tx": "Cổ thành đá nâu xám sừng sững giữa tinh không, trên tường có người canh. Ánh trăng đổ xuống như thác bạc.",
+   "c": [
+    1318
+   ],
+   "mh": "Hình thành và khối đá đỡ thành là minh họa.",
+   "noi": [
+    {
+     "id": "cua",
+     "t": "Cửa thứ nhất",
+     "x": 0,
+     "z": 600,
+     "to": 1,
+     "tx": "Nửa năm mới mở một lần. Tiếp dẫn sứ đón người vào thành.",
+     "c": [
+      1318
+     ]
+    },
+    {
+     "id": "thanh",
+     "t": "Cổ thành đá",
+     "x": 0,
+     "z": -60,
+     "to": 1,
+     "tx": "Không ai biết xây từ bao giờ. Trong thành có đại trận cấm kỵ viễn cổ.",
+     "c": [
+      1318,
+      1335
+     ]
+    },
+    {
+     "id": "lo",
+     "t": "Đầu cổ lộ",
+     "x": 0,
+     "z": 1250,
+     "to": 1,
+     "tx": "Các cổ lộ nhỏ trong vũ trụ đều đổ về đường lớn này.",
+     "c": [
+      1318
+     ],
+     "cao": 38
+    }
+   ]
+  },
+  {
+   "id": "hoang-kim",
+   "g": "hoang-kim",
+   "t": "Hoàng Kim Thất Thành",
+   "p": "Thành vàng trên cổ lộ hoàng kim",
+   "cong": [
+    60,
+    1200,
+    0,
+    0
+   ],
+   "nuoc": null,
+   "tx": "Kim quang rực rỡ, như luyện từ hoàng kim. Đá xây thành vàng óng, vừa giống kim loại vừa giống ngọc.",
+   "c": [
+    1476
+   ],
+   "mh": "Bố cục trong thành là minh họa.",
+   "noi": [
+    {
+     "id": "thanh",
+     "t": "Thành vàng",
+     "x": 0,
+     "z": -80,
+     "to": 1,
+     "tx": "Chứa cùng lúc mấy chục vạn tu sĩ, bên trong vẫn còn cư dân.",
+     "c": [
+      1476
+     ]
+    },
+    {
+     "id": "cua",
+     "t": "Cửa thành",
+     "x": 0,
+     "z": 640,
+     "to": 1,
+     "tx": "Lối vào thành trên cổ lộ.",
+     "c": [
+      1476
+     ]
+    },
+    {
+     "id": "lo",
+     "t": "Cổ lộ hoàng kim",
+     "x": 0,
+     "z": 1500,
+     "to": 1,
+     "tx": "Con đường đã hoang phế, các thành khác dọc đường đều bị hủy.",
+     "c": [
+      1476
+     ]
+    }
+   ]
+  }
+ ],
+ "duongChuong": {
+  "1": "/gia-thien/chuong-1-cwpqx7_SjaFL",
+  "6": "/gia-thien/chuong-6-OsmtjzZ0CW1l",
+  "7": "/gia-thien/chuong-7-vWGIPI_SlbV8",
+  "8": "/gia-thien/chuong-8-QD0gQgt!QCna",
+  "9": "/gia-thien/chuong-9-VGBeeAKJxLfu",
+  "10": "/gia-thien/chuong-10-H0ZRIqC0NYZx",
+  "11": "/gia-thien/chuong-11-dm7rDdkrcgnj",
+  "12": "/gia-thien/chuong-12-CJ20UwOCAZG_",
+  "13": "/gia-thien/chuong-13-Gd15HEDFmADp",
+  "14": "/gia-thien/chuong-14-zSdaB7G9Avy3",
+  "15": "/gia-thien/chuong-15-rp!XfB0c3jRd",
+  "16": "/gia-thien/chuong-16-Xu9MK8Hbs9Lv",
+  "20": "/gia-thien/chuong-20-VvnrXV_pKDk!",
+  "26": "/gia-thien/chuong-26-37hxWyGW7LgU",
+  "27": "/gia-thien/chuong-27-!orBEaFxi8dS",
+  "28": "/gia-thien/chuong-28-aRZFNu!Qd99C",
+  "29": "/gia-thien/chuong-29-W0bi5DZXFoJ_",
+  "32": "/gia-thien/chuong-32-v!l_tO31baJ!",
+  "34": "/gia-thien/chuong-34-dM6fqNR8WLuR",
+  "35": "/gia-thien/chuong-35-S_dZWmLckI_g",
+  "37": "/gia-thien/chuong-37-t976dBK4mavb",
+  "38": "/gia-thien/chuong-38-nnCCgA6VoePH",
+  "40": "/gia-thien/chuong-40-JOOQHxyb7qPh",
+  "49": "/gia-thien/chuong-49-XxtS9TO5oTRv",
+  "53": "/gia-thien/chuong-53-VepmQk_LX2d_",
+  "54": "/gia-thien/chuong-54-1sgvX3yqpusq",
+  "55": "/gia-thien/chuong-55-f5iBpirC7G_K",
+  "86": "/gia-thien/chuong-86-L5aaWGaqpdoN",
+  "87": "/gia-thien/chuong-87-0s!41aL_NTQH",
+  "99": "/gia-thien/chuong-99-6COa5HKcUUAm",
+  "107": "/gia-thien/chuong-107-EEvTzKLKNjnl"
+ }
+}

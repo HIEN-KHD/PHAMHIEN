@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Già Thiên 3D</title>
+<meta name="claude:search" content="Bản đồ 3D thế giới truyện Già Thiên của Thần Đông: Địa Cầu, Huỳnh Hoặc, Bắc Đẩu với năm đại vực, Tử Vi, Vĩnh Hằng, Nhân tộc đệ nhất quan, Hoàng Kim Thất Thành. Bấm vào từng thế giới để bay tới, bước qua cổng vào 16 cảnh núi sông và thành trì, xem sơ đồ 2D, mỗi thông tin kèm số chương.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,500;0,700;0,800;1,500&family=Alegreya+Sans:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="css/kieu.css">
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }
+</script>
+</head>
+<body>
+<main id="khung" aria-label="Cảnh 3D">
+  <canvas id="ve" tabindex="0" aria-label="Cảnh 3D, kéo chuột trái để xoay, lăn để phóng, bấm để xem thông tin"></canvas>
+  <div id="nhan" aria-label="Các địa điểm trong cảnh"></div>
+</main>
+
+<header id="dau">
+  <h1>Già Thiên</h1>
+  <nav id="duong-dan" aria-label="Bạn đang ở"></nav>
+</header>
+
+<aside id="bang" aria-live="polite">
+  <button id="gap" type="button" aria-expanded="true" aria-controls="ruot"><span class="mui" aria-hidden="true"></span><span class="chu">Thu gọn</span></button>
+  <div id="ruot"></div>
+</aside>
+
+<nav id="nut" aria-label="Điều khiển"></nav>
+<p id="meo"></p>
+
+<div id="cho" role="status">
+  <div class="cho-trong">
+    <p class="cho-ten">Già Thiên</p>
+    <p class="cho-cau" id="cho-cau">Chín con rồng kéo quan tài đồng đi qua tinh không.</p>
+    <div class="vach" aria-hidden="true"><i id="cho-vach"></i></div>
+    <p id="cho-chu">Đang tải thư viện 3D</p>
+  </div>
+</div>
+<div id="loe" aria-hidden="true"></div>
+
+<dialog id="so-do" aria-labelledby="so-do-ten">
+  <div class="hop-dau"><h2 id="so-do-ten">Sơ đồ 2D</h2><div id="so-do-muc"></div><button type="button" class="dong" data-dong>Đóng</button></div>
+  <div id="so-do-cuon"><div id="so-do-than"></div></div>
+  <p id="so-do-ghi"></p>
+</dialog>
+<dialog id="nguon" aria-labelledby="nguon-ten">
+  <div class="hop-dau"><h2 id="nguon-ten">Nguồn và phần ước lượng</h2><button type="button" class="dong" data-dong>Đóng</button></div>
+  <div id="nguon-than"></div>
+</dialog>
+<noscript><p style="position:fixed;inset:0;display:grid;place-items:center;background:#17100c;color:#f3e6cf">Trang này cần bật JavaScript để dựng cảnh 3D.</p></noscript>
+<script type="module" src="js/khoi-dong.js"></script>
+</body>
+</html>
