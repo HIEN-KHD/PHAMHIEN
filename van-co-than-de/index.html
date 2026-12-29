@@ -83,7 +83,7 @@ h1,h2,.ten{font-family:'Philosopher','Be Vietnam Pro',sans-serif;font-weight:700
  #tren{left:12px;right:12px;top:10px;flex-wrap:wrap;gap:8px}
  #tua{flex:1 0 100%}#tua h1{font-size:23px}#tua p{font-size:13px}
  .nut{padding:0 12px}
- #tren{gap:6px}#tren .nut{padding:0 9px;font-size:14px}#tren .doi button{padding:0 9px;font-size:14px}
+ .rong{display:none}#tren{gap:5px}#tren .nut{padding:0 8px;font-size:14px}#tren .doi{padding:0 2px}#tren .doi button{padding:0 7px;font-size:14px;min-width:44px}
  #tin{left:8px;right:8px;top:auto;bottom:8px;width:auto;max-height:46dvh;background:rgba(30,19,15,.95)}
  #tin .dau{padding:12px 50px 6px 16px}#tin .ten{font-size:21px}
  #tin .cuon{padding:0 16px 8px}#tin .chan{padding:8px 16px 12px}
@@ -97,7 +97,7 @@ h1,h2,.ten{font-family:'Philosopher','Be Vietnam Pro',sans-serif;font-weight:700
 <canvas id="gl" tabindex="0" aria-label="Cảnh 3D"></canvas><canvas id="sd" hidden aria-label="Sơ đồ 2D"></canvas><div id="nhan"></div>
 <header id="tren"><div id="tua"><h1>Vạn Cổ Thần Đế</h1><p>Bản đồ vũ trụ dựng theo lời truyện</p></div>
 <button class="nut" id="bRa" hidden>← Ra vũ trụ</button><button class="nut" id="bCao" hidden aria-pressed="false">Bay lên cao</button>
-<div class="doi" id="doi" role="group" aria-label="Kiểu xem"><button id="b3" aria-pressed="true">3D</button><button id="b2" aria-pressed="false">2D</button><button id="b4" aria-pressed="false">Cảnh giới</button></div>
+<div class="doi" id="doi" role="group" aria-label="Kiểu xem"><button id="b3" aria-pressed="true">Bản đồ<span class="rong"> 3D</span></button><button id="b2" aria-pressed="false"><span class="rong">Bản đồ </span>2D</button><button id="b4" aria-pressed="false">Cảnh giới</button></div>
 <button class="nut" id="bDs" aria-expanded="false">Danh sách</button><button class="nut" id="bNg">Nguồn</button></header>
 <nav id="ds" class="bang" hidden aria-label="Danh sách thế giới"></nav>
 <aside id="tin" class="bang" hidden aria-live="polite"><button class="dong" aria-label="Đóng" id="tinX">×</button><div class="dau"><div class="ten" id="tTen"></div><div class="loai" id="tLoai"></div></div><div class="cuon" id="tNd"></div><div class="chan" id="tCh"><button class="nut chinh" id="bVao">Bước qua cổng</button><div id="tBuoc" hidden><button class="nut" id="bThap">Bậc thấp hơn</button><button class="nut chinh" id="bCaoHon">Bậc cao hơn</button></div></div></aside>
@@ -106,7 +106,7 @@ h1,h2,.ten{font-family:'Philosopher','Be Vietnam Pro',sans-serif;font-weight:700
 <section id="nguon" class="bang" hidden role="dialog" aria-label="Nguồn và phần ước lượng"></section>
 <div id="cho"><div class="ten">Vạn Cổ Thần Đế</div><p id="choT">Đang tải thư viện 3D…</p><div id="vach"><i></i></div></div>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
-<script>window.addEventListener('error',function(e){var t=document.getElementById('choT');if(t&&!window.DA_CHAY)t.textContent='Chưa tải được phần 3D. Hãy kiểm tra mạng rồi tải lại trang. ('+(e.message||'lỗi tải')+')'},true)</script>
+<script>window.addEventListener('error',function(e){var t=document.getElementById('choT');if(t&&!window.DA_CHAY)t.textContent='Chưa tải được phần 3D. Hãy tải lại trang, hoặc mở bằng Chrome hay Edge bản mới. ('+(e.message||'lỗi tải')+')'},true)</script>
 <script type="module">
 import * as THREE from 'three';
 import { mergeGeometries, mergeVertices } from 'three/addons/utils/BufferGeometryUtils.js';
@@ -122,7 +122,7 @@ const TAU = Math.PI * 2, clamp = (x, a, b) => Math.max(a, Math.min(b, x)), lerp 
 const ss = (a, b, x) => { const t = clamp((x - a) / (b - a), 0, 1); return t * t * (3 - 2 * t); };
 const $ = s => document.querySelector(s);
 const CHAM = matchMedia('(pointer:coarse)').matches;            // màn hình chạm
-const NHE = CHAM || innerWidth < 760;                           // chế độ nhẹ cho điện thoại
+const NHE = CHAM || (innerWidth > 9 && innerWidth < 760);                           // chế độ nhẹ cho điện thoại
 const IT_CHUYEN_DONG = matchMedia('(prefers-reduced-motion: reduce)').matches;
 function rng(s) { return () => { s = s + 0x6D2B79F5 | 0; let t = Math.imul(s ^ s >>> 15, 1 | s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
 
@@ -1221,15 +1221,20 @@ class SoDo {
 
 /* ===== Khởi động, điều khiển, giao diện ===== */
 const cv = $('#gl'), sd2 = $('#sd');
-const rd = new THREE.WebGLRenderer({ canvas: cv, antialias: NHE, powerPreference: 'high-performance' });
-rd.toneMapping = THREE.ACESFilmicToneMapping; rd.shadowMap.enabled = true; rd.shadowMap.type = THREE.PCFSoftShadowMap; rd.info.autoReset = true;
+/* Máy không mở được WebGL thì trang vẫn chạy bằng bản đồ 2D */
+let rd = null; try { rd = new THREE.WebGLRenderer({ canvas: cv, antialias: NHE, powerPreference: 'high-performance' }); } catch (e) { console.warn('Không mở được WebGL', e); }
+if (rd) rd.toneMapping = THREE.ACESFilmicToneMapping, rd.shadowMap.enabled = true, rd.shadowMap.type = THREE.PCFSoftShadowMap;
 let PR = Math.min(devicePixelRatio || 1, NHE ? 1.5 : 1.75), cheDo = 'vt', vt, th = null, canh = null, sd = null, batDau = performance.now();
-const rtc = new THREE.WebGLRenderTarget(4, 4, { type: THREE.HalfFloatType, samples: NHE ? 0 : 4 }), comp = new EffectComposer(rd, rtc), rp = new RenderPass(new THREE.Scene(), new THREE.Camera()), bloom = new UnrealBloomPass(new V2(256, 256), .5, .7, .82);
-comp.addPass(rp); comp.addPass(bloom); comp.addPass(new OutputPass());
-function doCo() { const w = innerWidth, h = innerHeight; rd.setPixelRatio(PR); rd.setSize(w, h, false); comp.setPixelRatio(PR); comp.setSize(w, h); bloom.setSize(w * PR / 2, h * PR / 2); for (const c of [vt?.cam, canh?.cam, th?.cam]) if (c) { c.aspect = w / h; c.fov = c.userData.fov || c.fov; c.updateProjectionMatrix(); } sd && sd.co(); }
-addEventListener('resize', doCo);
+let comp, rp, bloom, thang3 = false;
+if (rd) { comp = new EffectComposer(rd, new THREE.WebGLRenderTarget(4, 4, { type: THREE.HalfFloatType, samples: NHE ? 0 : 4 })); rp = new RenderPass(new THREE.Scene(), new THREE.Camera()); bloom = new UnrealBloomPass(new V2(256, 256), .5, .7, .82); comp.addPass(rp); comp.addPass(bloom); comp.addPass(new OutputPass()); }
+/* khung hình vừa vẽ có đen kịt không (đọc ngay sau khi vẽ) */
+function denKit() { const g = rd.getContext(), W = g.drawingBufferWidth, H = g.drawingBufferHeight, b = new Uint8Array(W * 4); for (let i = 1; i < 16; i++) { g.readPixels(0, H * i / 16 | 0, W, 1, g.RGBA, g.UNSIGNED_BYTE, b); for (let k = 0; k < b.length; k += 4) if (b[k] + b[k + 1] + b[k + 2] > 12) return false; } return true; }
+function doCo() { const w = Math.max(innerWidth, 1), h = Math.max(innerHeight, 1); if (!rd) { sd && sd.co(); return; } rd.setPixelRatio(PR); rd.setSize(w, h, false); comp.setPixelRatio(PR); comp.setSize(w, h); bloom.setSize(w * PR / 2, h * PR / 2); for (const c of [vt?.cam, canh?.cam, th?.cam]) if (c) { c.aspect = w / h; c.fov = c.userData.fov || c.fov; c.updateProjectionMatrix(); } sd && sd.co(); }
+let daCham = false; for (const k of ['pointerdown', 'wheel', 'keydown']) addEventListener(k, () => daCham = true, { capture: true, passive: true });
+/* khung đổi cỡ khi người xem chưa chạm vào: căn lại toàn cảnh */
+addEventListener('resize', () => { doCo(); if (!daCham && vt && !window.VC?.dung) { if (cheDo === 'vt') vt.toanCanh(); else if (cheDo === '2d') sd.vua(1); } });
 function ve(dt, t) {
-  U.uTime.value = t; const o = cheDo === 'canh' ? canh : cheDo === 'cg' ? th : vt; if (!o) return; o.capNhat(dt, t); rd.toneMappingExposure = o.phoi || 1.12; rp.scene = o.s; rp.camera = o.cam; bloom.strength = o.no ?? .5; bloom.threshold = o.nguong ?? .85; comp.render(dt); nhan(o.cam);
+  U.uTime.value = t; const o = cheDo === 'canh' ? canh : cheDo === 'cg' ? th : vt; if (!o || !rd) return; o.capNhat(dt, t); rd.toneMappingExposure = o.phoi || 1.12; rp.scene = o.s; rp.camera = o.cam; bloom.strength = o.no ?? .5; bloom.threshold = o.nguong ?? .85; thang3 ? rd.render(o.s, o.cam) : comp.render(dt); nhan(o.cam);
 }
 let tr = 0, cham = 0, demCham = 0;
 function vong(now) { requestAnimationFrame(vong); if (window.VC?.dung) return; const dt = Math.min(.06, (now - tr) / 1000 || .016); const that = now - tr; tr = now; if (document.hidden) return; if (cheDo === '2d') { sd.ve(); return; } ve(dt, (now - batDau) / 1000);
@@ -1275,16 +1280,18 @@ function chonBac(id) {
   const nd = $('#tNd'); if (c.tl) nd.insertAdjacentHTML('beforeend', `<div class="y"><b>Tinh thần lực</b></div>` + c.tl.map(([t, p]) => `<div class="y">${t}<br>${chuong(p)}</div>`).join(''));
   if (c.nho.length) nd.insertAdjacentHTML('afterbegin', `<ol class="nho" style="--m:${CG_NHOM[c.nhom][1]}">` + c.nho.map(([t, p], k) => `<li><a href="${CH[p][1]}" target="_blank" rel="noopener" title="${CH[p][0]}"><i style="height:${26 + 74 * (k + 1) / c.nho.length}%"></i><span>${t}</span></a></li>`).join('') + '</ol>');
   $('#tCh').hidden = $('#tBuoc').hidden = false; $('#bThap').disabled = !i; $('#bCaoHon').disabled = i === CG.length - 1; $('#bThap').onclick = () => chonBac(CG[i - 1].id); $('#bCaoHon').onclick = () => chonBac(CG[i + 1].id);
-  th.toi(i); NH.forEach(n => n.chon = n.id === id); dauTrang('canh-gioi');
+  th.toi(i); NH.forEach(n => n.chon = n.id === id);
 }
 async function moCanhGioi() {
-  if (dangVao || cheDo === 'cg') return; dangVao = true;
+  if (dangVao || cheDo === 'cg') return;
+  if (!rd) { dongTin(); th ||= { bac: -1, toi() { }, bam() { }, quay() { }, keo() { }, phong() { }, toanCanh() { } }; cheDo = 'cg'; giaoDien(); $('#ds').hidden = false; return; }
+  dangVao = true;
   if (!th) { const c = $('#cho'); c.querySelector('.ten').textContent = 'Cảnh giới tu luyện'; tien(.05, 'Đang dựng thang cảnh giới…'); c.classList.remove('an'); await nghi(IT_CHUYEN_DONG ? 30 : 720); const m = new Thang(rd); await m.dung(async k => { tien(k); await nghi(16); }, vt.s); th = m; const g = Thang.goc(); Object.assign(th.dk, g, { t: g.t.clone(), d: g.d * 1.5, y: g.y - 1.2 }); Object.assign(th.dkMuon, g); c.classList.add('an'); }
-  dongTin(); cheDo = 'cg'; doCo(); giaoDien(); taoNhan(CG.map((c, i) => ({ id: c.id, ten: `${i + 1}. ${innerWidth < 760 ? c.ten.replace(/ cảnh$/, '') : c.ten}`, mau: CG_NHOM[c.nhom][1], uu: i % 14 ? 1 : .5, p: th.d[i].moc, bam: () => chonBac(c.id) }))); th.toanCanh(); dauTrang('canh-gioi'); dangVao = false;
+  dongTin(); cheDo = 'cg'; doCo(); giaoDien(); taoNhan(CG.map((c, i) => ({ id: c.id, ten: `${i + 1}. ${innerWidth < 760 ? c.ten.replace(/ cảnh$/, '') : c.ten}`, mau: CG_NHOM[c.nhom][1], uu: i % 14 ? 1 : .5, p: th.d[i].moc, bam: () => chonBac(c.id) }))); th.toanCanh(); dauTrang('ban-do'); dangVao = false;
 }
 function chon(id) {
   if (cheDo === 'cg') return chonBac(id);
-  const w = TG_ID[id]; if (!w) return; $('#ds').hidden = true; $('#bDs').setAttribute('aria-expanded', 'false'); hienTin(w, w.canh ? () => vaoCanh(w.canh) : null);
+  const w = TG_ID[id]; if (!w) return; $('#ds').hidden = true; $('#bDs').setAttribute('aria-expanded', 'false'); hienTin(w, w.canh && rd ? () => vaoCanh(w.canh) : null);
   if (cheDo === '2d') { sd.toi(id); vt.bayToi(id); } else { vt.bayToi(id); NH.forEach(n => n.chon = n.id === id); } dauTrang(id);
 }
 const dauTrang = h => { try { history.replaceState(null, '', '#' + h); } catch { } };
@@ -1295,7 +1302,7 @@ function tien(k, t) { $('#vach i').style.transform = `scaleX(${k})`; if (t) $('#
 let dangVao = false;
 async function vaoCanh(id) {
   if (dangVao) return; dangVao = true; const w = TG.find(a => a.canh === id), c = $('#cho'); if (cheDo === '2d') doi2D(false); c.querySelector('.ten').textContent = w.ten; tien(.05, 'Đang bước qua cổng…'); c.classList.remove('an'); await nghi(IT_CHUYEN_DONG ? 30 : 720);
-  try { if (canh) { canh.huy(); canh = null; } const m = new Canh(rd, id, w); await m.dung(async k => { tien(.1 + k * .85); await nghi(16); }); canh = m; cheDo = 'canh'; doCo(); giaoDien(); taoNhan(m.diem.map((d, i) => ({ ten: d.ten, p: d.p, mau: '#f3c06a', uu: i, bam: () => moDiem(d) }))); $('#tin').hidden = true; document.body.classList.remove('mo'); dauTrang('canh-' + id); ve(.016, (performance.now() - batDau) / 1000); }
+  try { if (canh) { canh.huy(); canh = null; } const m = new Canh(rd, id, w); await m.dung(async k => { tien(.1 + k * .85); await nghi(16); }); canh = m; cheDo = 'canh'; doCo(); giaoDien(); taoNhan(m.diem.map((d, i) => ({ ten: d.ten, p: d.p, mau: '#f3c06a', uu: i, bam: () => moDiem(d) }))); $('#tin').hidden = true; document.body.classList.remove('mo'); dauTrang('ban-do'); ve(.016, (performance.now() - batDau) / 1000); }
   catch (e) { console.error(e); cheDo = 'vt'; giaoDien(); taoNhanVT(); tien(1, 'Cảnh này chưa mở được trên máy bạn.'); await nghi(1500); }
   c.classList.add('an'); dangVao = false;
 }
@@ -1305,10 +1312,10 @@ function taoNhanVT() { taoNhan(TG.map(w => ({ id: w.id, ten: w.ten, mau: NHOM[w.
 
 function giaoDien() {
   const k = cheDo === 'canh'; $('#bRa').hidden = $('#bCao').hidden = !k; $('#doi').hidden = $('#bDs').hidden = $('#bToan').hidden = k; $('#can').hidden = !(k && CHAM); $('#nhan').hidden = cheDo === '2d'; sd2.hidden = cheDo !== '2d'; $('#ds').hidden = true;
-  $('#b3').setAttribute('aria-pressed', cheDo === 'vt'); $('#b4').setAttribute('aria-pressed', cheDo === 'cg'); lapDS(); $('#b2').setAttribute('aria-pressed', cheDo === '2d'); $('#tua h1').textContent = k ? canh.w.ten : cheDo === 'cg' ? 'Cảnh giới tu luyện' : 'Vạn Cổ Thần Đế'; $('#tua p').textContent = k ? canh.phu : cheDo === '2d' ? 'Sơ đồ nhìn từ trên xuống, bắc ở phía trên' : cheDo === 'cg' ? '15 bậc, từ thấp lên cao. Mỗi trụ đèn là một bậc nhỏ' : 'Bản đồ vũ trụ dựng theo lời truyện'; $('#bCao').textContent = 'Bay lên cao';
-  $('#meo').innerHTML = k ? (CHAM ? 'Vuốt để nhìn quanh. Chụm hai ngón để tiến lùi. Cần tròn để đi.' : '<b>Giữ trái</b> nhìn quanh · <b>Lăn</b> tới chỗ con trỏ · <b>Giữ giữa</b> dịch ngang, lên xuống · <b>W A S D</b> đi · <b>Bấm nhanh</b> xem thông tin') : CHAM ? (cheDo === '2d' ? 'Kéo để dịch. Chụm để phóng. Chạm vào một nơi để xem.' : 'Vuốt để xoay. Chụm để phóng. Chạm vào một ' + (cheDo === 'cg' ? 'bậc' : 'nơi') + ' để bay tới.') : (cheDo === '2d' ? '<b>Lăn</b> phóng tại con trỏ · <b>Kéo</b> để dịch · <b>Bấm nhanh</b> xem thông tin' : '<b>Lăn</b> phóng tại con trỏ · <b>Giữ giữa</b> kéo · <b>Giữ trái</b> xoay · <b>Bấm nhanh</b> xem thông tin');
+  $('#b3').setAttribute('aria-pressed', cheDo === 'vt'); $('#b4').setAttribute('aria-pressed', cheDo === 'cg'); $('#b3').hidden = !rd; lapDS(); $('#b2').setAttribute('aria-pressed', cheDo === '2d'); $('#tua h1').textContent = k ? canh.w.ten : cheDo === 'cg' ? 'Cảnh giới tu luyện' : 'Vạn Cổ Thần Đế'; $('#tua p').textContent = k ? canh.phu : cheDo === '2d' ? 'Sơ đồ nhìn từ trên xuống, bắc ở phía trên' : cheDo === 'cg' ? '15 bậc, từ thấp lên cao. Mỗi trụ đèn là một bậc nhỏ' : 'Bản đồ vũ trụ dựng theo lời truyện'; $('#bCao').textContent = 'Bay lên cao';
+  $('#meo').innerHTML = (rd ? '' : 'Trình duyệt này đang tắt đồ họa 3D (WebGL) nên trang hiện bản đồ 2D.<br>') + (k ? (CHAM ? 'Vuốt để nhìn quanh. Chụm hai ngón để tiến lùi. Cần tròn để đi.' : '<b>Giữ trái</b> nhìn quanh · <b>Lăn</b> tới chỗ con trỏ · <b>Giữ giữa</b> dịch ngang, lên xuống · <b>W A S D</b> đi · <b>Bấm nhanh</b> xem thông tin') : CHAM ? (cheDo === '2d' ? 'Kéo để dịch. Chụm để phóng. Chạm vào một nơi để xem.' : 'Vuốt để xoay. Chụm để phóng. Chạm vào một ' + (cheDo === 'cg' ? 'bậc' : 'nơi') + ' để bay tới.') : (cheDo === '2d' ? '<b>Lăn</b> phóng tại con trỏ · <b>Kéo</b> để dịch · <b>Bấm nhanh</b> xem thông tin' : '<b>Lăn</b> phóng tại con trỏ · <b>Giữ giữa</b> kéo · <b>Giữ trái</b> xoay · <b>Bấm nhanh</b> xem thông tin'));
 }
-function doi2D(b) { cheDo = b ? '2d' : 'vt'; if (b) { sd ||= new SoDo(sd2); sd.chon = vt.chon; sd.co(); if (vt.chon) sd.toi(vt.chon); } giaoDien(); if (!b) taoNhanVT(), NH.forEach(n => n.chon = n.id === vt.chon); }
+function doi2D(b) { if (!rd) b = true; cheDo = b ? '2d' : 'vt'; if (b) { sd ||= new SoDo(sd2); sd.chon = vt.chon; sd.co(); if (vt.chon) sd.toi(vt.chon); } giaoDien(); if (!b) taoNhanVT(), NH.forEach(n => n.chon = n.id === vt.chon); }
 
 /* — chuột và chạm — */
 // Nhãn không chặn chuột: kéo hay chụm bắt đầu trên nhãn vẫn điều khiển cảnh, bấm nhanh thì dò nhãn trước.
@@ -1330,7 +1337,7 @@ const CAN = { x: 0, y: 0 }; { const c = $('#can'), n = c.firstElementChild, q = 
 
 $('#tinX').onclick = dongTin; $('#bRa').onclick = raVuTru; $('#bCao').onclick = () => { const b = canh.doiCao(); $('#bCao').textContent = b ? 'Xuống đất' : 'Bay lên cao'; $('#bCao').setAttribute('aria-pressed', b); };
 $('#b3').onclick = () => { if (cheDo === 'vt') return; if (cheDo === 'cg') dongTin(); doi2D(false); }; $('#b4').onclick = moCanhGioi; $('#b2').onclick = () => { if (cheDo === '2d') return; if (cheDo === 'cg') dongTin(); doi2D(true); };
-$('#bToan').onclick = () => { dongTin(); if (cheDo === 'cg') { th.toanCanh(); return; } vt.toanCanh(); if (cheDo === '2d') sd.vua(); dauTrang('toan-canh'); };
+$('#bToan').onclick = () => { dongTin(); if (cheDo === 'cg') { th.toanCanh(); return; } vt.toanCanh(); if (cheDo === '2d') sd.vua(); dauTrang('ban-do'); };
 $('#bDs').onclick = () => { const h = $('#ds').hidden; $('#ds').hidden = !h; $('#bDs').setAttribute('aria-expanded', h); };
 function lapDS() { const cg = cheDo === 'cg'; $('#ds').innerHTML = cg ? Object.entries(CG_NHOM).reverse().map(([k, [t, m]]) => `<h2 style="--m:${m}">${t}</h2>` + CG.map((c, i) => [c, i]).filter(([c]) => c.nhom === k).reverse().map(([c, i]) => `<button data-id="${c.id}"><span>${i + 1}. ${c.ten}</span>${c.nho.length ? `<small>${c.nho.length} bậc nhỏ</small>` : ''}</button>`).join('')).join('') : Object.entries(NHOM).map(([k, [t, m]]) => `<h2 style="--m:${m}">${t}</h2>` + TG.filter(w => w.nhom === k).map(w => `<button data-id="${w.id}"><span>${w.ten}</span>${w.canh ? '<small>có cổng</small>' : ''}</button>`).join('')).join(''); }
 $('#ds').onclick = e => { const b = e.target.closest('button'); b && chon(b.dataset.id); };
@@ -1340,10 +1347,16 @@ $('#nguon').innerHTML = `<button class="dong" aria-label="Đóng">×</button><h2
 $('#bNg').onclick = () => { $('#nguon').hidden = !$('#nguon').hidden; }; $('#nguon .dong').onclick = () => $('#nguon').hidden = true;
 
 (async () => {
+  while (!(innerWidth > 9 && innerHeight > 9)) await nghi(120); // khung còn ẩn, chưa có kích thước
   tien(.08, 'Đang tạo vân đá, ngói, lá…'); await nghi(20); taoVan(); tien(.15, 'Đang dựng vũ trụ…'); await nghi(20); U.uFogP.value.set(1e-7, 0, 0); U.uNh.value = T.nhieu;
-  vt = new VuTru(rd); await vt.dung(async k => { tien(k); await nghi(16); }); const g = VuTru.goc(); Object.assign(vt.dk, g, { t: g.t.clone(), d: g.d * 1.7, y: g.y + .5 }); Object.assign(vt.dkMuon, g); vt.phoi = 1.18; vt.no = .55; vt.nguong = .8; doCo(); taoNhanVT(); giaoDien(); window.DA_CHAY = true; tien(1);
+  if (!rd) vt = { chon: null, cong: {}, bayToi(id) { this.chon = id; }, toanCanh() { } };
+  else { vt = new VuTru(rd); await vt.dung(async k => { tien(k); await nghi(16); }); const g = VuTru.goc(); Object.assign(vt.dk, g, { t: g.t.clone(), d: g.d * 1.7, y: g.y + .5 }); Object.assign(vt.dkMuon, g); vt.phoi = 1.18; vt.no = .55; vt.nguong = .8; }
+  doCo(); if (rd) taoNhanVT(); giaoDien(); if (!rd) doi2D(true); window.DA_CHAY = true; tien(1);
   { const o = { ve, chon, vaoCanh, raVuTru, doi2D, moCanhGioi, chonBac, get th() { return th; }, get vt() { return vt; }, get canh() { return canh; }, get sd() { return sd; }, get che() { return cheDo; } }; window.VC = Object.defineProperties(window.VC || {}, Object.getOwnPropertyDescriptors(o)); }
-  const h = location.hash.slice(1); if (h.startsWith('canh-') && TG.some(w => w.canh === h.slice(5))) await vaoCanh(h.slice(5)); else { if (!window.VC.dung) vt.toanCanh(); $('#cho').classList.add('an'); if (h === '2d') doi2D(true); else if (h === 'canh-gioi') await moCanhGioi(); else if (TG_ID[h]) chon(h); }
+  const h = location.hash.slice(1); if (rd && h.startsWith('canh-') && TG.some(w => w.canh === h.slice(5))) await vaoCanh(h.slice(5)); else { if (!window.VC.dung) vt.toanCanh(); $('#cho').classList.add('an'); if (h === '2d') doi2D(true); else if (h === 'canh-gioi') await moCanhGioi(); else if (TG_ID[h]) chon(h); }
+  /* máy vẽ hiệu ứng sáng ra khung đen thì vẽ thẳng; vẫn đen thì sang 2D */
+  if (rd && cheDo === 'vt' && !document.hidden && innerWidth > 9) { ve(.016, 1); if (denKit()) { thang3 = true; ve(.016, 1); if (denKit()) doi2D(true); } }
+  if (rd) cv.addEventListener('webglcontextlost', e => { e.preventDefault(); if (cheDo === 'canh') { canh = null; $('#cho').classList.add('an'); } dongTin(); doi2D(true); });
   requestAnimationFrame(vong);
 })();
 

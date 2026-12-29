@@ -83,7 +83,7 @@ h1,h2,.ten{font-family:'Philosopher','Be Vietnam Pro',sans-serif;font-weight:700
  #tren{left:12px;right:12px;top:10px;flex-wrap:wrap;gap:8px}
  #tua{flex:1 0 100%}#tua h1{font-size:23px}#tua p{font-size:13px}
  .nut{padding:0 12px}
- #tren{gap:6px}#tren .nut{padding:0 9px;font-size:14px}#tren .doi button{padding:0 9px;font-size:14px}
+ .rong{display:none}#tren{gap:5px}#tren .nut{padding:0 8px;font-size:14px}#tren .doi{padding:0 2px}#tren .doi button{padding:0 7px;font-size:14px;min-width:44px}
  #tin{left:8px;right:8px;top:auto;bottom:8px;width:auto;max-height:46dvh;background:rgba(30,19,15,.95)}
  #tin .dau{padding:12px 50px 6px 16px}#tin .ten{font-size:21px}
  #tin .cuon{padding:0 16px 8px}#tin .chan{padding:8px 16px 12px}
@@ -97,7 +97,7 @@ h1,h2,.ten{font-family:'Philosopher','Be Vietnam Pro',sans-serif;font-weight:700
 <canvas id="gl" tabindex="0" aria-label="Cảnh 3D"></canvas><canvas id="sd" hidden aria-label="Sơ đồ 2D"></canvas><div id="nhan"></div>
 <header id="tren"><div id="tua"><h1>Vạn Cổ Thần Đế</h1><p>Bản đồ vũ trụ dựng theo lời truyện</p></div>
 <button class="nut" id="bRa" hidden>← Ra vũ trụ</button><button class="nut" id="bCao" hidden aria-pressed="false">Bay lên cao</button>
-<div class="doi" id="doi" role="group" aria-label="Kiểu xem"><button id="b3" aria-pressed="true">3D</button><button id="b2" aria-pressed="false">2D</button><button id="b4" aria-pressed="false">Cảnh giới</button></div>
+<div class="doi" id="doi" role="group" aria-label="Kiểu xem"><button id="b3" aria-pressed="true">Bản đồ<span class="rong"> 3D</span></button><button id="b2" aria-pressed="false"><span class="rong">Bản đồ </span>2D</button><button id="b4" aria-pressed="false">Cảnh giới</button></div>
 <button class="nut" id="bDs" aria-expanded="false">Danh sách</button><button class="nut" id="bNg">Nguồn</button></header>
 <nav id="ds" class="bang" hidden aria-label="Danh sách thế giới"></nav>
 <aside id="tin" class="bang" hidden aria-live="polite"><button class="dong" aria-label="Đóng" id="tinX">×</button><div class="dau"><div class="ten" id="tTen"></div><div class="loai" id="tLoai"></div></div><div class="cuon" id="tNd"></div><div class="chan" id="tCh"><button class="nut chinh" id="bVao">Bước qua cổng</button><div id="tBuoc" hidden><button class="nut" id="bThap">Bậc thấp hơn</button><button class="nut chinh" id="bCaoHon">Bậc cao hơn</button></div></div></aside>
@@ -106,7 +106,7 @@ h1,h2,.ten{font-family:'Philosopher','Be Vietnam Pro',sans-serif;font-weight:700
 <section id="nguon" class="bang" hidden role="dialog" aria-label="Nguồn và phần ước lượng"></section>
 <div id="cho"><div class="ten">Vạn Cổ Thần Đế</div><p id="choT">Đang tải thư viện 3D…</p><div id="vach"><i></i></div></div>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
-<script>window.addEventListener('error',function(e){var t=document.getElementById('choT');if(t&&!window.DA_CHAY)t.textContent='Chưa tải được phần 3D. Hãy kiểm tra mạng rồi tải lại trang. ('+(e.message||'lỗi tải')+')'},true)</script>
+<script>window.addEventListener('error',function(e){var t=document.getElementById('choT');if(t&&!window.DA_CHAY)t.textContent='Chưa tải được phần 3D. Hãy tải lại trang, hoặc mở bằng Chrome hay Edge bản mới. ('+(e.message||'lỗi tải')+')'},true)</script>
 <script type="module">
 import * as THREE from 'three';
 import { mergeGeometries, mergeVertices } from 'three/addons/utils/BufferGeometryUtils.js';
